@@ -1,0 +1,2 @@
+# Standard library only. No requests, no feedparser, no API key, no model.
+pytest>=8.0

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/vPwg+4bn/zy7QxFI14cpKikPEOw</id>
+  <title>arXiv Query: search_query=cat:cs.CL AND all:"Arabic"&amp;id_list=&amp;start=0&amp;max_results=3</title>
+  <updated>2026-12-24T09:19:30Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:cs.CL+AND+all:%22Arabic%22&amp;start=0&amp;max_results=3&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>3</opensearch:itemsPerPage>
+  <opensearch:totalResults>1563</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38800v1</id>
+    <title>Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot</title>
+    <updated>2026-12-23T10:38:45Z</updated>
+    <link href="https://arxiv.org/abs/2612.38800v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38800v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Open text-to-speech (TTS) models now accept Arabic dialect tags, but their output is still often hard to understand. We test a simple, data-light fix: the model reads dialect transcripts (text only), an off-the-shelf speech recognizer (ASR) keeps the best of four takes per sentence, and the model is fine-tuned on its own kept takes. We apply this to five dialects (Egyptian, Saudi, Gulf, Moroccan, Tunisian), two architectures (a masked discrete-token model and a flow-matching model), and to both a general multilingual base and dialect-specialized bases. Word error rate falls in every setting, significantly in 5 of 8, without hurting predicted quality or dialect identity, including on models already fine-tuned on dialect speech, and two recognizers not used in training confirm the drop in most settings. The verifier is also the limit: replacing it with a dialect-trained ASR, masking misrecognized words, or selecting takes with a phoneme recognizer does not help, and a controlled test shows that neither a phoneme recognizer nor a diacritizing ASR reliably hears word-initial vowels. Our results suggest that correct vowels have to come from real dialect speech in the base model rather than from ASR-filtered self-training.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T10:38:45Z</published>
+    <arxiv:comment>6 pages, 6 tables. Accepted at the Second Workshop on Knowledge-Augmented Multimodal Information Processing (KAMIP 2026), in conjunction with IEEE BigData 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Zeyad Asayed</name>
+    </author>
+    <author>
+      <name>Hossam Elsafty</name>
+    </author>
+    <author>
+      <name>Farizeh Aldabbas</name>
+    </author>
+    <author>
+      <name>David Berghaus</name>
+    </author>
+    <author>
+      <name>Rafet Sifa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38621v1</id>
+    <title>Multilingual Financial Embeddings via Multi-Stage Ensemble Distillation: A Controlled Study</title>
+    <updated>2026-12-23T08:58:07Z</updated>
+    <link href="https://arxiv.org/abs/2612.38621v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38621v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Adapting text embeddings to the financial domain often trades multilingual ability for domain terminology. We study a three-stage distillation pipeline on a trilingual Arabic, German, and English regulatory corpus: contrastive fine-tuning (Stage~I), distillation from LLM relevance preferences (Stage~II), and ensemble distillation of both into one 278M student (Stage~III). Our findings are mixed. First, the non-adapted mE5-base encoder is hard to beat: it is stronger on most tasks, and distilling it alone into a fresh student matches it. Second, aggressive contrastive fine-tuning damages the encoder, and ensemble distillation recovers much of the loss (about 9 points on a four-task average over the documented Stage~I recipe, stable across three seeds), with the base-encoder member of the ensemble playing an important role. Third, a gentler Stage~I recipe and training-free weight interpolation with the base encoder (WiSE-FT) recover most of the remaining loss, and interpolating the distilled student slightly exceeds the base encoder on average (three seeds; the weight was not chosen on held-out data). The student is as cheap to serve as mE5-base and encodes 1.9 times faster than BGE-M3, but it stays well below mE5-base on multilingual retrieval, and stage-order ablations are inconclusive.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T08:58:07Z</published>
+    <arxiv:comment>10 pages, 2 figures, 8 tables. Accepted at the 3rd IEEE International Workshop on Large Language Models for Finance (LLM for Finance), IEEE BigData 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Farizeh Aldabbas</name>
+    </author>
+    <author>
+      <name>Tobias Deußer</name>
+    </author>
+    <author>
+      <name>Hossam Elsafty</name>
+    </author>
+    <author>
+      <name>Rafet Sifa</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2612.38136v1</id>
+    <title>Geometric Regularization with Optimal Transport for Zero-Shot Cross-Lingual Question Answering</title>
+    <updated>2026-12-23T01:26:09Z</updated>
+    <link href="https://arxiv.org/abs/2612.38136v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2612.38136v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Zero-shot cross-lingual extractive question answering (QA) transfers answer localization from English to a target language without target-language QA labels, yet alignment methods often trade target gains for source-language forgetting or answer-boundary ambiguity. We show that global-only Optimal Transport (OT), without span-aware local projection or boundary regularization, can fall below a zero-shot baseline because excessive global pulling reduces inter-token discriminability and blurs answer boundaries. We resolve this through spatial-domain coordination, combining (i) spatial alignment via macro OT plus gamma-barycentric span projection, (ii) a domain-consistency anchor from a frozen-teacher/LoRA-student architecture that protects source-language representations, and (iii) a margin-based boundary regularizer in logit space. Evaluated on XLM-R across Vietnamese, Arabic, and Hindi, our framework improves XQuAD by an average of +5.2 EM / +7.0 F1 and MLQA by +1.1 EM / +0.6 F1 while preserving English performance across in-domain and held-out benchmarks. Across three seeds, dynamically scheduling the boundary regularizer yields no reliable advantage over keeping it constant (and is slightly less consistent on Vietnamese XQuAD), indicating that regularization matters more than its schedule. A supplementary single-seed mmBERT run exhibits a similar trend.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-12-23T01:26:09Z</published>
+    <arxiv:comment>Accepted into Main of the 20th Conference of the European Chapter of the Association for Computational Linguistics (EACL 2027)</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Vinh Q. Vo</name>
+    </author>
+    <author>
+      <name>Tin Ngo Trung</name>
+    </author>
+    <author>
+      <name>Anh Trac Duc Dinh</name>
+    </author>
+    <author>
+      <name>Tho T. Quan</name>
+    </author>
+    <author>
+      <name>Anh Duc Le</name>
+    </author>
+  </entry>
+</feed>

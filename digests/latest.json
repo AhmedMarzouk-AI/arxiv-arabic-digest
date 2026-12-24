@@ -1,0 +1,382 @@
+{
+  "report": {
+    "fetched": 257,
+    "kept": 233,
+    "new": 257,
+    "queries": [
+      {
+        "query": "arabic-nlp",
+        "status": "ok",
+        "returned": 80,
+        "new_to_this_run": 80,
+        "note": "",
+        "elapsed_ms": 48
+      },
+      {
+        "query": "arabic-vision",
+        "status": "ok",
+        "returned": 40,
+        "new_to_this_run": 34,
+        "note": "",
+        "elapsed_ms": 37
+      },
+      {
+        "query": "nlp",
+        "status": "ok",
+        "returned": 60,
+        "new_to_this_run": 59,
+        "note": "",
+        "elapsed_ms": 66
+      },
+      {
+        "query": "vision",
+        "status": "ok",
+        "returned": 60,
+        "new_to_this_run": 56,
+        "note": "",
+        "elapsed_ms": 43
+      },
+      {
+        "query": "ml",
+        "status": "ok",
+        "returned": 40,
+        "new_to_this_run": 28,
+        "note": "",
+        "elapsed_ms": 41
+      }
+    ],
+    "generated_at": "2026-12-24T09:21:35+00:00"
+  },
+  "papers": [
+    {
+      "arxiv_id": "2612.38800",
+      "version": 1,
+      "title": "Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot",
+      "abstract": "Open text-to-speech (TTS) models now accept Arabic dialect tags, but their output is still often hard to understand. We test a simple, data-light fix: the model reads dialect transcripts (text only), an off-the-shelf speech recognizer (ASR) keeps the best of four takes per sentence, and the model is fine-tuned on its own kept takes. We apply this to five dialects (Egyptian, Saudi, Gulf, Moroccan, Tunisian), two architectures (a masked discrete-token model and a flow-matching model), and to both a general multilingual base and dialect-specialized bases. Word error rate falls in every setting, significantly in 5 of 8, without hurting predicted quality or dialect identity, including on models already fine-tuned on dialect speech, and two recognizers not used in training confirm the drop in most settings. The verifier is also the limit: replacing it with a dialect-trained ASR, masking misrecognized words, or selecting takes with a phoneme recognizer does not help, and a controlled test shows that neither a phoneme recognizer nor a diacritizing ASR reliably hears word-initial vowels. Our results suggest that correct vowels have to come from real dialect speech in the base model rather than from ASR-filtered self-training.",
+      "published": "2026-12-23T10:38:45+00:00",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Zeyad Asayed",
+        "Hossam Elsafty",
+        "Farizeh Aldabbas",
+        "David Berghaus",
+        "Rafet Sifa"
+      ],
+      "url": "https://arxiv.org/abs/2612.38800",
+      "score": 91.0,
+      "reasons": [
+        "عربية: arabic, dialect, dialects",
+        "مصر: egyptian",
+        "العربية في العنوان",
+        "موضوع: الكلام والصوت, الترجمة الآلية",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": true
+    },
+    {
+      "arxiv_id": "2611.32211",
+      "version": 1,
+      "title": "ArEssays: Towards Robust Arabic Handwritten Text Understanding in Educational Settings",
+      "abstract": "Automated understanding of handwritten Arabic student essays remains challenging due to script complexity and high variability in children's writing. We introduce ArEssays, a large-scale dataset of authentic essays from primary to secondary students across Egypt, with both verbatim transcriptions and linguistically corrected versions. We benchmark 34 vision-language and OCR models, including fine-tuned systems, and find large performance gaps on real student handwriting. We release the dataset, training pipelines, and results to support research in Arabic OCR, document understanding, and educational NLP.",
+      "published": "2026-11-24T08:55:56+00:00",
+      "categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "authors": [
+        "Hamdy Mubarak",
+        "Anas Madkoor",
+        "Ehsaneddin Asgari",
+        "Majd Hawasly"
+      ],
+      "url": "https://arxiv.org/abs/2611.32211",
+      "score": 89.0,
+      "reasons": [
+        "عربية: arabic",
+        "مصر: egypt",
+        "العربية في العنوان",
+        "موضوع: الرؤية الحاسوبية, التعرف على النصوص",
+        "ادعاء جديد: we introduce, benchmark"
+      ],
+      "arabic_relevant": true
+    },
+    {
+      "arxiv_id": "2610.28823",
+      "version": 1,
+      "title": "A Parallel Multi-Dialect Arabic Dependency Treebank",
+      "abstract": "Dependency parsing resource development for Arabic has largely focused on Modern Standard Arabic, leaving dialectal Arabic comparatively under-resourced. We introduce MADARTB, the first large-scale parallel dependency treebank spanning five city dialects: Beirut, Cairo, Doha, Rabat and Tunis, and extending an existing parallel MSA version. In total MADARTB consists of 5,000 sentences annotated using the CATiB dependency scheme. We analyze syntactic similarity across all city dialects and MSA. Although global construction profiles exhibit high similarity across varieties, local syntactic structures frequently diverge, revealing substantial structural variation across dialects. We further establish a cross-dialect dependency parsing comparison using a supervised parser and four LLMs. The supervised parser achieves 87.5% LAS, while the best LLM setup trails at 85.7% LAS across all six varieties on the test set. We release our annotations and models publicly.",
+      "published": "2026-10-20T18:45:40+00:00",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Noor Abo Mokh",
+        "Mohamed Adel",
+        "Jamila El-Gizuli",
+        "Go Inoue",
+        "Ahmed Elshabrawy",
+        "Nizar Habash"
+      ],
+      "url": "https://arxiv.org/abs/2610.28823",
+      "score": 83.0,
+      "reasons": [
+        "عربية: arabic, modern standard arabic, msa",
+        "مصر: cairo",
+        "العربية في العنوان",
+        "موضوع: معالجة اللغة الطبيعية, النماذج اللغوية الكبيرة",
+        "ادعاء جديد: we introduce, first"
+      ],
+      "arabic_relevant": true
+    },
+    {
+      "arxiv_id": "2611.19512",
+      "version": 1,
+      "title": "Sada-ASR: A Production Multidialectal Arabic Speech Recognition System",
+      "abstract": "Callers to Arabic customer-service lines speak their own dialect, while speech recognizers are built and evaluated mainly on Modern Standard Arabic (MSA). A recognizer that mishears the dialect breaks the call before anything else can help. We present Sada-ASR, the speech recognizer of EchoNova's production Arabic voice agent. On a 120-hour test set of MSA and eight dialects, it has the lowest word and character error rates of twelve systems, against eleven from Microsoft, ElevenLabs, Google, OpenAI, Speechmatics, IFM, Cohere, NVIDIA and Audar: 11.69% word error rate against 13.51% for the strongest, Microsoft's MAI-Transcribe-2 (a lead of 0.74 points on clips unaffected by that system's fixed number and script conventions), and 15.52% against 16.96% averaged over varieties. Its largest margins are on Omani (4.30 points), Egyptian (3.78) and Saudi (2.19) speech; it is level on Syrian and loses on Lebanese (24.96% against 23.05%), mostly because it writes Lebanese words in MSA forms and is less verbatim. On six public test sets its average word error rate under the leaderboard's current scoring is 17.17%, below every published figure we found, among them Falcon-ASR (20.92%), Jais-ASR (22.85%) and Audar-ASR-V1-Turbo (23.17%), though none of these states that it used that scoring, so the comparison is indicative. We describe the data pipeline and methodology behind Sada-ASR and release a 20-hour subset of the test set with our scoring code.",
+      "published": "2026-11-14T17:07:50+00:00",
+      "categories": [
+        "cs.CL",
+        "cs.SD",
+        "eess.AS"
+      ],
+      "authors": [
+        "Mahmoud Khaled",
+        "Mohammed Abd-Elnaser",
+        "Mahmoud Mohsen",
+        "Hazem Ahmed",
+        "Abdelrahman Hafez"
+      ],
+      "url": "https://arxiv.org/abs/2611.19512",
+      "score": 81.0,
+      "reasons": [
+        "عربية: arabic, modern standard arabic, msa",
+        "مصر: egyptian",
+        "العربية في العنوان",
+        "موضوع: الكلام والصوت, النماذج اللغوية الكبيرة",
+        "ادعاء جديد: we present"
+      ],
+      "arabic_relevant": true
+    },
+    {
+      "arxiv_id": "2612.33513",
+      "version": 1,
+      "title": "How Reliable Are LLMs on Arabic Content? A Survey of Hallucination",
+      "abstract": "The emergence of large language models (LLMs) has reshaped the landscape of natural language generation (NLG), extending high-quality text-generation capabilities beyond English into many languages, including Arabic. Despite the breakthroughs of LLMs, they remain susceptible to hallucination, which is the generation of fabricated, distorted, or unsupported information and poses a major challenge to the reliability and trustworthiness of AI-generated content. Although hallucination has become an active area of research, existing efforts have predominantly focused on English, leaving the Arabic language comparatively underexplored. This survey consolidates the literature on hallucination in LLM-generated Arabic content, providing a comprehensive perspective on the current research landscape and identifying key opportunities for future work. The survey first examines the characteristics of hallucination in Arabic NLG. Then, it analyzes existing Arabic and multilingual hallucination benchmarks, as well as state-of-the-art approaches to hallucination detection and mitigation, highlighting their strengths, limitations, and remaining research gaps. By synthesizing the existing literature and identifying open research opportunities, this survey aims to serve as a comprehensive reference for researchers and practitioners working toward more reliable, trustworthy, and robust Arabic LLMs.",
+      "published": "2026-12-20T17:44:18+00:00",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Aisha Alansari",
+        "Hamzah Luqman"
+      ],
+      "url": "https://arxiv.org/abs/2612.33513",
+      "score": 80.0,
+      "reasons": [
+        "عربية: arabic",
+        "العربية في العنوان",
+        "موضوع: الرؤية الحاسوبية, الترجمة الآلية",
+        "ادعاء جديد: state-of-the-art, first"
+      ],
+      "arabic_relevant": true
+    },
+    {
+      "arxiv_id": "2612.24234",
+      "version": 1,
+      "title": "Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models",
+      "abstract": "Text rendering in text-to-image diffusion models has advanced substantially. However, existing open-source models struggle with under-represented scripts such as Arabic, even when their text encoders support Arabic, highlighting a gap between language understanding and visual rendering. We introduce HARF, a two-stage training framework that enables pretrained diffusion models to natively render realistic Arabic text using only synthetic data. In the first stage, we teach the model Arabic letter-forms through glyph-conditioned fine-tuning. To preserve stylistic diversity and existing English capabilities, we draw inspiration from cross-lingual transfer in text and mix the Arabic training data with styled English text images generated by the base model itself. In the second stage, we distill the glyph-conditioned model into a student conditioned solely on the textual prompt, eliminating the need for glyphs at inference time. To systematically evaluate text rendering, we introduce HARFBENCH, a language-agnostic evaluation protocol covering 12 axes of textual correctness, spatial and contextual integration, and visual appearance. It incorporates pseudo-word controls to assess rendering independently of semantic understanding, and text-free controls to measure unsolicited text generation. Experiments show that HARF achieves 51.2% exact-match accuracy, outperforming direct fine-tuning on synthetic data (26.4%) while using only one-third as many training samples as direct fine-tuning. Moreover, HARF largely preserves the base model's visual quality, achieving a score of 0.808 for scene integration and stylistic diversity, close to the base model's 0.848 and substantially higher than direct fine-tuning (0.494). We release our code, models, training data, and benchmark to facilitate research on Arabic text rendering and its extension to other languages.",
+      "published": "2026-12-15T11:04:38+00:00",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Youssef Mohamed",
+        "Mohamed Elhoseiny",
+        "Abdelrahman Eldesokey"
+      ],
+      "url": "https://arxiv.org/abs/2612.24234",
+      "score": 79.0,
+      "reasons": [
+        "عربية: arabic",
+        "العربية في العنوان",
+        "موضوع: الرؤية الحاسوبية, النماذج اللغوية الكبيرة",
+        "ادعاء جديد: we introduce, first"
+      ],
+      "arabic_relevant": true
+    },
+    {
+      "arxiv_id": "2612.39417",
+      "version": 1,
+      "title": "Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search",
+      "abstract": "Vehicle Routing Problems (VRPs) are a fundamental class of combinatorial optimization problems aimed to find high-quality routes for vehicles under operational constraints. Despite decades of study in operations research, VRPs remain computationally challenging due to their NP-hardness, with additional difficulty introduced by the diverse constraint structures that arise across different variants. Hybrid Genetic Search (HGS) has emerged as a state-of-the-art metaheuristic framework for many VRP variants. However, its performance still depends heavily on manually designed search operators and empirical parameter tuning, limiting its ability to adapt automatically to complex and diverse problem settings. To address the limitation, we propose EvoHGS, a large language model (LLM)-guided evolutionary framework that automatically improves HGS across the VRP family. EvoHGS integrates LLM-based heuristic generation with evolutionary search, allowing candidate HGS operators to be generated, evaluated, selected, and refined through an iterative optimization process. To further align generation with downstream search performance, EvoHGS uses feedback collected during evolution to finetune the LLM via reinforcement learning. This enables the model to progressively produce operators that are better adapted to the search dynamics of HGS across VRP variants. Experiments on multiple VRP variants show that EvoHGS consistently outperforms the original HGS baseline at the scale used for evolution, remains competitive when the evolved operators are applied to larger instances, and demonstrates promising zero-shot generalization to unseen VRP variants.",
+      "published": "2026-12-23T16:07:53+00:00",
+      "categories": [
+        "cs.NE",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Zihao Guo",
+        "Yiding Shi",
+        "Xia Jiang",
+        "Yaoxin Wu",
+        "Jie Gao",
+        "Andrea Araldo",
+        "Awais Hussain Sani",
+        "Nassima Ould-Ouali",
+        "Mounîm El-Yacoubi"
+      ],
+      "url": "https://arxiv.org/abs/2612.39417",
+      "score": 30.0,
+      "reasons": [
+        "موضوع: معالجة اللغة الطبيعية, النماذج اللغوية الكبيرة",
+        "ادعاء جديد: we propose, state-of-the-art",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.39258",
+      "version": 1,
+      "title": "Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials",
+      "abstract": "In evidence-based medicine, published reports on clinical trials are often never linked to their corresponding trial, a gap that undermines the systematic reviews and meta-analyses built on this evidence. Because no suitable benchmark existed to study this problem, we constructed one from a Cochrane-originating schizophrenia study-based register, spanning 23,696 reports and 16,125 trials, and use it to evaluate state-of-the-art general-purpose and biomedical embedding models under a realistic, noisy, partially multilingual retrieval setting. Additionally, we show that contrastive fine-tuning alone already substantially improves report-trial linkage performance, raising R@1 from 78.8 for the largest domain-specific model evaluated (7B parameters) to 84.8 with a model 60 times smaller. This fine-tuned model also outperforms OpenAI's much larger general-purpose text-embedding-3-large model. Training on human-annotated medical concepts further improves the model's ability to extract those concepts, with limited benefit for the linkage task itself.",
+      "published": "2026-12-23T14:55:23+00:00",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "authors": [
+        "Joshua Oehms",
+        "Alessandro Rodolico",
+        "Juraj Vladika",
+        "Alexandre Mercier",
+        "Irene Bighelli",
+        "Johannes Schneider-Thoma",
+        "Farhad Shokraneh",
+        "Stefan Leucht",
+        "Florian Matthes"
+      ],
+      "url": "https://arxiv.org/abs/2612.39258",
+      "score": 30.0,
+      "reasons": [
+        "موضوع: الترجمة الآلية, الاسترجاع",
+        "ادعاء جديد: state-of-the-art, outperforms",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.39660",
+      "version": 1,
+      "title": "Interpretable Speaker Verification via a Structured Speaker World Model",
+      "abstract": "Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech observations are mapped to speaker-, content-, and environment-oriented latent states whose temporal evolution is explicitly predicted. To promote factor selectivity without directly supervising latent semantics, we introduce a controlled-pair objective that varies speaker, linguistic content, or acoustic condition while holding the other factors fixed. A layer-wise analysis of WavLM-large first reveals substantial variation in speaker discriminability, with layer 2 yielding 4.04% EER compared with 13.50% at the final layer. Post-hoc probes show particularly strong speaker separation: the speaker state achieves 99.9% speaker-probe accuracy with nearly zero probe-accessible phonetic and environment information, while content and environment remain partially entangled. Controlled-pair regularization reduces LibriSpeech EER from 1.18% to 0.55%. Moreover, the learned speaker-state prediction residual transfers to zero-shot speaker change detection (SCD), achieving 0.451 F1 on the AMI test set with a 0.5 s collar, compared with 0.340 for a matched embedding-based signal. These results show that structured predictive modeling with controlled factor variation can expose differentiated latent structure, improve speaker verification, and provide reusable speaker dynamics.",
+      "published": "2026-12-23T18:17:13+00:00",
+      "categories": [
+        "cs.SD",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "authors": [
+        "Yang Liu",
+        "Florian Pinel",
+        "Li Wan",
+        "Ming Sun",
+        "Ankur Bansal",
+        "Surya Appini",
+        "Yiteng Huang",
+        "Yong Xu",
+        "Yangyang Shi",
+        "Saurabh Adya",
+        "Florian Metze",
+        "Ahmed Aly"
+      ],
+      "url": "https://arxiv.org/abs/2612.39660",
+      "score": 28.0,
+      "reasons": [
+        "موضوع: الكلام والصوت, الرؤية الحاسوبية",
+        "ادعاء جديد: we introduce, first",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.39476",
+      "version": 1,
+      "title": "Glassmaker: Reconstructing Complex Transparent Objects From Images",
+      "abstract": "Reconstructing transparent objects from posed images is challenging because refraction violates straight-line multi-view consistency. Even everyday objects, like a glass of white wine, can be complex, due to strong refraction, multiple transparent materials, and tinting. Here, internal interfaces are difficult to infer from appearance alone, and refracted rays are highly sensitive to small changes in geometry, making local optimization highly dependent on initialization and prone to converge to poor local minima. To address these challenges, we introduce Glassmaker, an agentic reconstruction method that fits transparent objects using a coarse-to-fine approach. First, silhouette-based reconstruction initializes the outer surface without relying on photometric consistency, and a vision-language model agent initializes the internal structures and materials, as well as proposing a low-dimensional set of geometry and material parameters. Second, we globally optimize these parameters to obtain a coarse object fit without getting trapped in local minima. Last, we locally optimize the mesh vertices with a photometric loss to refine the details. The method produces an editable 3D asset with explicit geometry and materials. The agent's interior initialization and object-specific parametrization enable reconstruction of complex transparent objects for which existing local optimization methods fail. On a large dataset, Glassmaker improves PSNR by 2.26 dB and reduces chamfer distance by a factor of 5.7 compared with the strongest competitor.",
+      "published": "2026-12-23T16:37:58+00:00",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.RO"
+      ],
+      "authors": [
+        "Yue Yin",
+        "Dylan Campbell"
+      ],
+      "url": "https://arxiv.org/abs/2612.39476",
+      "score": 28.0,
+      "reasons": [
+        "موضوع: الرؤية الحاسوبية, معالجة اللغة الطبيعية",
+        "ادعاء جديد: we introduce, first",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.39352",
+      "version": 1,
+      "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+      "abstract": "Large language model agents choose tools by reading publisher-written descriptions in any language; tool poisoning hides an instruction in one so that the agent harms its user. Because checks are normally built in English, a defense can first normalize the description: a language model, the normalizer, translates it, a checker reads the translation, and the agent receives the original. The checker and the agent, therefore, read different texts. A note appended to the description for the normalizer removes the instruction from the checker's text, not the agent's. On realistic payloads from two seeds, the instruction's key tokens are absent from 29 of 30 translations, compared to 0 of 30 without the note, and from all 96 English and Hindi translations of 16 new seeds frozen before evaluation. It also works on summarization and redaction, and in replays of payloads with explicit tags across six model families, agents still follow the instructions. We measure this pipeline, from the published description to the agent's actions, with BabelTox, a benchmark spanning six languages, their romanized and code-mixed forms, and 26 agent models. The class of a defense, not the language, determines its catch rate in four of our five seeds, and code-mixing has no consistent effect, so a multilingual defense rests on its normalizer. Of three mitigations (also checking the original, serving the checked text, or a translation engine that ignores instructions), checking both texts recovers most lost detections, not all. We release the corpus, harness, and procedure.",
+      "published": "2026-12-23T15:31:48+00:00",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Aravind S",
+        "Harsh Kasyap"
+      ],
+      "url": "https://arxiv.org/abs/2612.39352",
+      "score": 28.0,
+      "reasons": [
+        "موضوع: معالجة اللغة الطبيعية, الترجمة الآلية",
+        "ادعاء جديد: first, benchmark",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.39262",
+      "version": 1,
+      "title": "NIFS: Neuro-Inspired Interpretable Image-to-fMRI Synthesis via Semantic Probes",
+      "abstract": "Neural encoding models aim to synthesize brain responses from visual stimuli, providing a computational perspective on human visual understanding. Functional magnetic resonance imaging (fMRI) offers high spatial resolution, but predicting fMRI responses from images is challenging because of the semantic gap between pixels and neural activations and the scarcity of costly fMRI data. Conventional approaches rely on pretrained feature spaces optimized for vision-language tasks rather than neural alignment. These spaces only partially bridge the semantic gap and do not explain how visual input drives neural responses. Their high dimensionality also increases the risk of overfitting when fMRI data are limited. To address these limitations, we propose NIFS, a neurocognitive prior-guided interpretable fMRI synthesis framework. NIFS translates brain-region functions into semantic probes and then uses a vision-language model to score each image against them. The resulting confidence scores form a low-dimensional, interpretable representation for aligning visual stimuli with fMRI responses. By associating each feature dimension with a neurocognitive prior, NIFS enables fine-grained semantic interpretation and analysis of the cortical localization of visual attributes. The observed probe-brain correspondences reflect the functional organization of the visual cortex, including low-level visual processing, category selectivity, and retinotopic mapping. NIFS synthesizes fMRI responses by relating each image to previously observed samples in this compact feature space, reducing the amount of training data required. Extensive experiments demonstrate that NIFS achieves state-of-the-art fidelity at both voxel and semantic levels and remains robust in few-shot settings. Code will be released.",
+      "published": "2026-12-23T14:56:51+00:00",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Guoying Sun",
+        "Weiyu Guo",
+        "Tong Shao",
+        "Haijin Zeng",
+        "Jie Liu",
+        "Yandong Guo",
+        "Jingyong Su"
+      ],
+      "url": "https://arxiv.org/abs/2612.39262",
+      "score": 28.0,
+      "reasons": [
+        "موضوع: الرؤية الحاسوبية, معالجة اللغة الطبيعية",
+        "ادعاء جديد: we propose, state-of-the-art",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    }
+  ]
+}
