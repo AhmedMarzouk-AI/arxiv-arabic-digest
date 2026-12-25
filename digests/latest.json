@@ -1,8 +1,8 @@
 {
   "report": {
-    "fetched": 257,
-    "kept": 233,
-    "new": 257,
+    "fetched": 266,
+    "kept": 127,
+    "new": 152,
     "queries": [
       {
         "query": "arabic-nlp",
@@ -10,7 +10,7 @@
         "returned": 80,
         "new_to_this_run": 80,
         "note": "",
-        "elapsed_ms": 48
+        "elapsed_ms": 589
       },
       {
         "query": "arabic-vision",
@@ -18,362 +18,345 @@
         "returned": 40,
         "new_to_this_run": 34,
         "note": "",
-        "elapsed_ms": 37
+        "elapsed_ms": 341
       },
       {
         "query": "nlp",
         "status": "ok",
         "returned": 60,
-        "new_to_this_run": 59,
+        "new_to_this_run": 60,
         "note": "",
-        "elapsed_ms": 66
+        "elapsed_ms": 31
       },
       {
         "query": "vision",
         "status": "ok",
         "returned": 60,
-        "new_to_this_run": 56,
+        "new_to_this_run": 57,
         "note": "",
-        "elapsed_ms": 43
+        "elapsed_ms": 31
       },
       {
         "query": "ml",
         "status": "ok",
         "returned": 40,
-        "new_to_this_run": 28,
+        "new_to_this_run": 35,
         "note": "",
-        "elapsed_ms": 41
+        "elapsed_ms": 255
       }
     ],
-    "generated_at": "2026-12-24T09:21:35+00:00"
+    "generated_at": "2026-12-25T11:56:57+00:00"
   },
   "papers": [
     {
-      "arxiv_id": "2612.38800",
+      "arxiv_id": "2612.41207",
       "version": 1,
-      "title": "Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot",
-      "abstract": "Open text-to-speech (TTS) models now accept Arabic dialect tags, but their output is still often hard to understand. We test a simple, data-light fix: the model reads dialect transcripts (text only), an off-the-shelf speech recognizer (ASR) keeps the best of four takes per sentence, and the model is fine-tuned on its own kept takes. We apply this to five dialects (Egyptian, Saudi, Gulf, Moroccan, Tunisian), two architectures (a masked discrete-token model and a flow-matching model), and to both a general multilingual base and dialect-specialized bases. Word error rate falls in every setting, significantly in 5 of 8, without hurting predicted quality or dialect identity, including on models already fine-tuned on dialect speech, and two recognizers not used in training confirm the drop in most settings. The verifier is also the limit: replacing it with a dialect-trained ASR, masking misrecognized words, or selecting takes with a phoneme recognizer does not help, and a controlled test shows that neither a phoneme recognizer nor a diacritizing ASR reliably hears word-initial vowels. Our results suggest that correct vowels have to come from real dialect speech in the base model rather than from ASR-filtered self-training.",
-      "published": "2026-12-23T10:38:45+00:00",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "authors": [
-        "Zeyad Asayed",
-        "Hossam Elsafty",
-        "Farizeh Aldabbas",
-        "David Berghaus",
-        "Rafet Sifa"
-      ],
-      "url": "https://arxiv.org/abs/2612.38800",
-      "score": 91.0,
-      "reasons": [
-        "عربية: arabic, dialect, dialects",
-        "مصر: egyptian",
-        "العربية في العنوان",
-        "موضوع: الكلام والصوت, الترجمة الآلية",
-        "حديثة (أقل من 48 ساعة)"
-      ],
-      "arabic_relevant": true
-    },
-    {
-      "arxiv_id": "2611.32211",
-      "version": 1,
-      "title": "ArEssays: Towards Robust Arabic Handwritten Text Understanding in Educational Settings",
-      "abstract": "Automated understanding of handwritten Arabic student essays remains challenging due to script complexity and high variability in children's writing. We introduce ArEssays, a large-scale dataset of authentic essays from primary to secondary students across Egypt, with both verbatim transcriptions and linguistically corrected versions. We benchmark 34 vision-language and OCR models, including fine-tuned systems, and find large performance gaps on real student handwriting. We release the dataset, training pipelines, and results to support research in Arabic OCR, document understanding, and educational NLP.",
-      "published": "2026-11-24T08:55:56+00:00",
-      "categories": [
-        "cs.CL",
-        "cs.CV"
-      ],
-      "authors": [
-        "Hamdy Mubarak",
-        "Anas Madkoor",
-        "Ehsaneddin Asgari",
-        "Majd Hawasly"
-      ],
-      "url": "https://arxiv.org/abs/2611.32211",
-      "score": 89.0,
-      "reasons": [
-        "عربية: arabic",
-        "مصر: egypt",
-        "العربية في العنوان",
-        "موضوع: الرؤية الحاسوبية, التعرف على النصوص",
-        "ادعاء جديد: we introduce, benchmark"
-      ],
-      "arabic_relevant": true
-    },
-    {
-      "arxiv_id": "2610.28823",
-      "version": 1,
-      "title": "A Parallel Multi-Dialect Arabic Dependency Treebank",
-      "abstract": "Dependency parsing resource development for Arabic has largely focused on Modern Standard Arabic, leaving dialectal Arabic comparatively under-resourced. We introduce MADARTB, the first large-scale parallel dependency treebank spanning five city dialects: Beirut, Cairo, Doha, Rabat and Tunis, and extending an existing parallel MSA version. In total MADARTB consists of 5,000 sentences annotated using the CATiB dependency scheme. We analyze syntactic similarity across all city dialects and MSA. Although global construction profiles exhibit high similarity across varieties, local syntactic structures frequently diverge, revealing substantial structural variation across dialects. We further establish a cross-dialect dependency parsing comparison using a supervised parser and four LLMs. The supervised parser achieves 87.5% LAS, while the best LLM setup trails at 85.7% LAS across all six varieties on the test set. We release our annotations and models publicly.",
-      "published": "2026-10-20T18:45:40+00:00",
+      "title": "Evolving Agent Expertise from Conversational Feedback",
+      "abstract": "Deployed Large Language Model (LLM) agents accumulate extensive interaction logs in which user feedback implicitly signals where and how the model should improve. Learning from such feedback is difficult because the signal is both weak and mixed. It is weak because it arrives as free-form text with no success oracle, and because each remark covers only a fragment of what a task requires, so a reusable lesson emerges only after many remarks are aggregated. It is mixed because a single remark may point to a flawed procedure, a missing fact, or a skill applied where it does not belong. Existing methods each maintain a single kind of store and therefore absorb only part of this signal. Memory systems retain facts but never distill them into procedures, while skill-evolution methods distill procedures but discard the facts and never learn when a skill should not be applied. To address this, we present SkillWeave, which learns from feedback logs alone, without a success oracle or parameter updates, by jointly evolving a skill library, an evidence-grounded knowledge base, and the applicability conditions of each skill. Logs are processed in batches. Each batch first extracts missing facts, then groups logs into task topics, and finally creates or revises one skill per topic together with the conditions that govern its use. On user-feedback benchmarks covering legal, academic, and open-domain tasks, SkillWeave outperforms up to eight memory and skill-evolution baselines across three backbone LLMs, and it stays competitive on long-document tasks. Code is available at https://github.com/bebr2/SkillWeave .",
+      "published": "2026-12-24T16:24:24+00:00",
       "categories": [
         "cs.CL"
       ],
       "authors": [
-        "Noor Abo Mokh",
-        "Mohamed Adel",
-        "Jamila El-Gizuli",
-        "Go Inoue",
-        "Ahmed Elshabrawy",
-        "Nizar Habash"
+        "Changyue Wang",
+        "Runzhong Qiao",
+        "Qingyao Ai",
+        "Mo Yu",
+        "Blaze Chen",
+        "Weihang Su",
+        "Min Zhang",
+        "Yiqun Liu"
       ],
-      "url": "https://arxiv.org/abs/2610.28823",
-      "score": 83.0,
-      "reasons": [
-        "عربية: arabic, modern standard arabic, msa",
-        "مصر: cairo",
-        "العربية في العنوان",
-        "موضوع: معالجة اللغة الطبيعية, النماذج اللغوية الكبيرة",
-        "ادعاء جديد: we introduce, first"
-      ],
-      "arabic_relevant": true
-    },
-    {
-      "arxiv_id": "2611.19512",
-      "version": 1,
-      "title": "Sada-ASR: A Production Multidialectal Arabic Speech Recognition System",
-      "abstract": "Callers to Arabic customer-service lines speak their own dialect, while speech recognizers are built and evaluated mainly on Modern Standard Arabic (MSA). A recognizer that mishears the dialect breaks the call before anything else can help. We present Sada-ASR, the speech recognizer of EchoNova's production Arabic voice agent. On a 120-hour test set of MSA and eight dialects, it has the lowest word and character error rates of twelve systems, against eleven from Microsoft, ElevenLabs, Google, OpenAI, Speechmatics, IFM, Cohere, NVIDIA and Audar: 11.69% word error rate against 13.51% for the strongest, Microsoft's MAI-Transcribe-2 (a lead of 0.74 points on clips unaffected by that system's fixed number and script conventions), and 15.52% against 16.96% averaged over varieties. Its largest margins are on Omani (4.30 points), Egyptian (3.78) and Saudi (2.19) speech; it is level on Syrian and loses on Lebanese (24.96% against 23.05%), mostly because it writes Lebanese words in MSA forms and is less verbatim. On six public test sets its average word error rate under the leaderboard's current scoring is 17.17%, below every published figure we found, among them Falcon-ASR (20.92%), Jais-ASR (22.85%) and Audar-ASR-V1-Turbo (23.17%), though none of these states that it used that scoring, so the comparison is indicative. We describe the data pipeline and methodology behind Sada-ASR and release a 20-hour subset of the test set with our scoring code.",
-      "published": "2026-11-14T17:07:50+00:00",
-      "categories": [
-        "cs.CL",
-        "cs.SD",
-        "eess.AS"
-      ],
-      "authors": [
-        "Mahmoud Khaled",
-        "Mohammed Abd-Elnaser",
-        "Mahmoud Mohsen",
-        "Hazem Ahmed",
-        "Abdelrahman Hafez"
-      ],
-      "url": "https://arxiv.org/abs/2611.19512",
-      "score": 81.0,
-      "reasons": [
-        "عربية: arabic, modern standard arabic, msa",
-        "مصر: egyptian",
-        "العربية في العنوان",
-        "موضوع: الكلام والصوت, النماذج اللغوية الكبيرة",
-        "ادعاء جديد: we present"
-      ],
-      "arabic_relevant": true
-    },
-    {
-      "arxiv_id": "2612.33513",
-      "version": 1,
-      "title": "How Reliable Are LLMs on Arabic Content? A Survey of Hallucination",
-      "abstract": "The emergence of large language models (LLMs) has reshaped the landscape of natural language generation (NLG), extending high-quality text-generation capabilities beyond English into many languages, including Arabic. Despite the breakthroughs of LLMs, they remain susceptible to hallucination, which is the generation of fabricated, distorted, or unsupported information and poses a major challenge to the reliability and trustworthiness of AI-generated content. Although hallucination has become an active area of research, existing efforts have predominantly focused on English, leaving the Arabic language comparatively underexplored. This survey consolidates the literature on hallucination in LLM-generated Arabic content, providing a comprehensive perspective on the current research landscape and identifying key opportunities for future work. The survey first examines the characteristics of hallucination in Arabic NLG. Then, it analyzes existing Arabic and multilingual hallucination benchmarks, as well as state-of-the-art approaches to hallucination detection and mitigation, highlighting their strengths, limitations, and remaining research gaps. By synthesizing the existing literature and identifying open research opportunities, this survey aims to serve as a comprehensive reference for researchers and practitioners working toward more reliable, trustworthy, and robust Arabic LLMs.",
-      "published": "2026-12-20T17:44:18+00:00",
-      "categories": [
-        "cs.CL"
-      ],
-      "authors": [
-        "Aisha Alansari",
-        "Hamzah Luqman"
-      ],
-      "url": "https://arxiv.org/abs/2612.33513",
-      "score": 80.0,
-      "reasons": [
-        "عربية: arabic",
-        "العربية في العنوان",
-        "موضوع: الرؤية الحاسوبية, الترجمة الآلية",
-        "ادعاء جديد: state-of-the-art, first"
-      ],
-      "arabic_relevant": true
-    },
-    {
-      "arxiv_id": "2612.24234",
-      "version": 1,
-      "title": "Harf: Bridging the Rendering Gap for Arabic Text in Text-to-Image Diffusion Models",
-      "abstract": "Text rendering in text-to-image diffusion models has advanced substantially. However, existing open-source models struggle with under-represented scripts such as Arabic, even when their text encoders support Arabic, highlighting a gap between language understanding and visual rendering. We introduce HARF, a two-stage training framework that enables pretrained diffusion models to natively render realistic Arabic text using only synthetic data. In the first stage, we teach the model Arabic letter-forms through glyph-conditioned fine-tuning. To preserve stylistic diversity and existing English capabilities, we draw inspiration from cross-lingual transfer in text and mix the Arabic training data with styled English text images generated by the base model itself. In the second stage, we distill the glyph-conditioned model into a student conditioned solely on the textual prompt, eliminating the need for glyphs at inference time. To systematically evaluate text rendering, we introduce HARFBENCH, a language-agnostic evaluation protocol covering 12 axes of textual correctness, spatial and contextual integration, and visual appearance. It incorporates pseudo-word controls to assess rendering independently of semantic understanding, and text-free controls to measure unsolicited text generation. Experiments show that HARF achieves 51.2% exact-match accuracy, outperforming direct fine-tuning on synthetic data (26.4%) while using only one-third as many training samples as direct fine-tuning. Moreover, HARF largely preserves the base model's visual quality, achieving a score of 0.808 for scene integration and stylistic diversity, close to the base model's 0.848 and substantially higher than direct fine-tuning (0.494). We release our code, models, training data, and benchmark to facilitate research on Arabic text rendering and its extension to other languages.",
-      "published": "2026-12-15T11:04:38+00:00",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "authors": [
-        "Youssef Mohamed",
-        "Mohamed Elhoseiny",
-        "Abdelrahman Eldesokey"
-      ],
-      "url": "https://arxiv.org/abs/2612.24234",
-      "score": 79.0,
-      "reasons": [
-        "عربية: arabic",
-        "العربية في العنوان",
-        "موضوع: الرؤية الحاسوبية, النماذج اللغوية الكبيرة",
-        "ادعاء جديد: we introduce, first"
-      ],
-      "arabic_relevant": true
-    },
-    {
-      "arxiv_id": "2612.39417",
-      "version": 1,
-      "title": "Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search",
-      "abstract": "Vehicle Routing Problems (VRPs) are a fundamental class of combinatorial optimization problems aimed to find high-quality routes for vehicles under operational constraints. Despite decades of study in operations research, VRPs remain computationally challenging due to their NP-hardness, with additional difficulty introduced by the diverse constraint structures that arise across different variants. Hybrid Genetic Search (HGS) has emerged as a state-of-the-art metaheuristic framework for many VRP variants. However, its performance still depends heavily on manually designed search operators and empirical parameter tuning, limiting its ability to adapt automatically to complex and diverse problem settings. To address the limitation, we propose EvoHGS, a large language model (LLM)-guided evolutionary framework that automatically improves HGS across the VRP family. EvoHGS integrates LLM-based heuristic generation with evolutionary search, allowing candidate HGS operators to be generated, evaluated, selected, and refined through an iterative optimization process. To further align generation with downstream search performance, EvoHGS uses feedback collected during evolution to finetune the LLM via reinforcement learning. This enables the model to progressively produce operators that are better adapted to the search dynamics of HGS across VRP variants. Experiments on multiple VRP variants show that EvoHGS consistently outperforms the original HGS baseline at the scale used for evolution, remains competitive when the evolved operators are applied to larger instances, and demonstrates promising zero-shot generalization to unseen VRP variants.",
-      "published": "2026-12-23T16:07:53+00:00",
-      "categories": [
-        "cs.NE",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "authors": [
-        "Zihao Guo",
-        "Yiding Shi",
-        "Xia Jiang",
-        "Yaoxin Wu",
-        "Jie Gao",
-        "Andrea Araldo",
-        "Awais Hussain Sani",
-        "Nassima Ould-Ouali",
-        "Mounîm El-Yacoubi"
-      ],
-      "url": "https://arxiv.org/abs/2612.39417",
+      "url": "https://arxiv.org/abs/2612.41207",
       "score": 30.0,
       "reasons": [
-        "موضوع: معالجة اللغة الطبيعية, النماذج اللغوية الكبيرة",
-        "ادعاء جديد: we propose, state-of-the-art",
+        "موضوع: التعرف على النصوص, معالجة اللغة الطبيعية",
+        "ادعاء جديد: we present, outperforms",
         "حديثة (أقل من 48 ساعة)"
       ],
       "arabic_relevant": false
     },
     {
-      "arxiv_id": "2612.39258",
+      "arxiv_id": "2612.40611",
       "version": 1,
-      "title": "Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials",
-      "abstract": "In evidence-based medicine, published reports on clinical trials are often never linked to their corresponding trial, a gap that undermines the systematic reviews and meta-analyses built on this evidence. Because no suitable benchmark existed to study this problem, we constructed one from a Cochrane-originating schizophrenia study-based register, spanning 23,696 reports and 16,125 trials, and use it to evaluate state-of-the-art general-purpose and biomedical embedding models under a realistic, noisy, partially multilingual retrieval setting. Additionally, we show that contrastive fine-tuning alone already substantially improves report-trial linkage performance, raising R@1 from 78.8 for the largest domain-specific model evaluated (7B parameters) to 84.8 with a model 60 times smaller. This fine-tuned model also outperforms OpenAI's much larger general-purpose text-embedding-3-large model. Training on human-annotated medical concepts further improves the model's ability to extract those concepts, with limited benefit for the linkage task itself.",
-      "published": "2026-12-23T14:55:23+00:00",
+      "title": "Detecting Alzheimer's Disease from Speech with Whisper: Dual Acoustic-Linguistic Analysis and Contextual Coherence via Full-Transcript Prompting",
+      "abstract": "Alzheimer's disease (AD), a progressive neurodegenerative disorder exhibiting accelerating prevalence in aging societies, necessitates innovative early detection methods to enable timely clinical interventions. This study presents a novel framework leveraging Whisper---a state-of-the-art multilingual speech recognition model---for comprehensive AD detection through dual acoustic-linguistic analysis and systematic transfer learning optimization. To overcome Whisper's contextual fragmentation in segmented speech processing, we develop a Full-Transcript Prompting (FTP) strategy that establishes cross-segment contextual coherence using complete dialogue transcripts as semantic anchors. The framework introduces three key innovations: 1) Dual-mode feature extraction combining Whisper's acoustic embeddings with linguistically informed text analysis, 2) Architecture-preserving transfer learning that fully utilizes Whisper's pretrained parameters without structural modification, and 3) Multilingual extension through joint training and enhanced fine-tuning strategies. Our approach achieves relative performance improvements of 1.8%-11% across multiple parameter configurations, yielding benchmark results of 85.92\\% accuracy and 86.11% F1-score on the ADReSSo dataset. On the low-resource ADReSS-M dataset, the aggregated vote result is treated as the primary metric and achieves 60.87% accuracy, while the best-seed result reaches 67.39% accuracy.",
+      "published": "2026-12-24T08:53:19+00:00",
       "categories": [
-        "cs.CL",
-        "cs.IR"
+        "eess.AS",
+        "cs.CL"
       ],
       "authors": [
-        "Joshua Oehms",
-        "Alessandro Rodolico",
-        "Juraj Vladika",
-        "Alexandre Mercier",
-        "Irene Bighelli",
-        "Johannes Schneider-Thoma",
-        "Farhad Shokraneh",
-        "Stefan Leucht",
-        "Florian Matthes"
+        "Jinpeng Li",
+        "Wei-Qiang Zhang"
       ],
-      "url": "https://arxiv.org/abs/2612.39258",
+      "url": "https://arxiv.org/abs/2612.40611",
       "score": 30.0,
       "reasons": [
-        "موضوع: الترجمة الآلية, الاسترجاع",
+        "موضوع: الكلام والصوت, الرؤية الحاسوبية",
+        "ادعاء جديد: state-of-the-art, novel",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.41344",
+      "version": 1,
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "abstract": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to understand, or unrealistic for home-based care. We introduce DemenCare, a caregiver-centric evaluation framework with pilot human evaluation for assessing LLM-generated educational support for informal dementia caregivers. DemenCare defines ten metrics across five categories: safety, actionability, empathy, clarity, and grounding. We conduct two human rating studies comparing peer-written and LLM-generated answers to informal caregiver questions. The results show that AI-generated responses generally receive higher ratings than sampled peer-written responses on most dimensions. Additionally, we find that grounding alone does not guarantee stronger empathy, redirection, or crisis-sensitive support. In particular, retrieval-augmented generation (RAG) answers score higher than baseline LLM answers on reading level and are otherwise rated similarly, with no gain in empathy or redirection. DemenCare provides a literature-informed candidate metric set, an operational scoring rubric, and pilot evidence about its use for developing and auditing AI systems for informal dementia caregiver support, without implying readiness for autonomous clinical deployment. The present evaluation covers 45 answers spanning 25 unique caregiver questions and should be read as hypothesis-generating rather than as a comprehensive benchmark.",
+      "published": "2026-12-24T18:00:43+00:00",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "authors": [
+        "Tyler Morris",
+        "Carter Whitworth",
+        "Jennifer Martindale-Adams",
+        "Linda O. Nichols",
+        "Sharon Bowland",
+        "Yunhe Feng",
+        "Xiaopeng Zhao",
+        "Wenjun Zhou"
+      ],
+      "url": "https://arxiv.org/abs/2612.41344",
+      "score": 28.0,
+      "reasons": [
+        "موضوع: معالجة اللغة الطبيعية, النماذج اللغوية الكبيرة",
+        "ادعاء جديد: we introduce, benchmark",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.41273",
+      "version": 1,
+      "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+      "abstract": "Evaluating driving vision-language-action (VLA) policies across diverse traffic conditions requires costly closed-loop simulation. We study budgeted agentic verification, where an agent adaptively selects experiments to answer behavioral questions and accumulates experience across sessions. Although failure rates vary across conditions, discrepancies between prior estimates and observations may recur across related maneuvers. Building on this insight, we introduce TestDrive, a self-evolving verification agent that utilizes observed driving outcomes to learn action-level corrections to priors elicited by a language model. Rather than transferring failure rates directly, TestDrive applies these corrections to each condition's own prior. Within each session, the agent selects informative experiments and integrates their outcomes with prior estimates to answer behavioral questions. Across sessions, it updates and reuses learned corrections to improve predictions for previously untested conditions. We further introduce two verification QA benchmarks, B2D-VerQA-192 and CVC-VerQA-50, covering driving failures and traffic-rule-related outcomes, with policy-specific reference answers derived from independent closed-loop simulations. In single-session verification with 144 simulation requests, TestDrive outperforms the strongest baseline by 2.6 to 6.2 percentage points across both benchmarks and two driving VLA policies, SimLingo and ORION. In continual verification, learned corrections improve initial accuracy on new conditions by 9.2 percentage points for SimLingo and 16.8 for ORION compared with a variant without correction memory.",
+      "published": "2026-12-24T17:11:27+00:00",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "authors": [
+        "Jiho Choi",
+        "Vijay Kumar BG",
+        "Sparsh Garg",
+        "Hyunjung Shim",
+        "Manmohan Chandraker",
+        "Abhishek Aich"
+      ],
+      "url": "https://arxiv.org/abs/2612.41273",
+      "score": 28.0,
+      "reasons": [
+        "موضوع: الرؤية الحاسوبية, معالجة اللغة الطبيعية",
+        "ادعاء جديد: we introduce, outperforms",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.41272",
+      "version": 1,
+      "title": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs",
+      "abstract": "Comprehensive traffic state awareness is essential for modern transportation management, yet full sensor coverage across urban transportation systems remains impractical due to cost constraints. To bridge this gap, this study targets zero-shot urban traffic state inference for unseen nodes lacking detector deployment by proposing a Semantically-guided Dynamic Metric Learning (SDML) framework. Unlike existing methods tied to spatial proximity, SDML constructs a Large Language Model (LLM)-augmented Knowledge Graph (KG) to model traffic nodes as semantic entities within the heterogeneous contexts shaping urban traffic dynamics. It synergizes structured KG representation with the powerful semantic reasoning of LLMs, yielding semantic embeddings as node priors through KG embedding techniques. Building upon these priors, SDML develops a dynamic metric learning model that characterizes traffic state similarities between nodes within a latent metric space. To capture time-varying traffic state correlations among nodes, this model extends conventional metric learning by conditioning learned metrics on temporal contexts, enabling dynamic similarity quantification. The similarity-based formulation inherits the strong generalization capability of metric learning, while achieving remarkable superiority in computational complexity, inference efficiency and model interpretability. Validation on real-world traffic flow and parking datasets demonstrates that SDML outperforms state-of-the-art baselines, including LLM-based approaches. Furthermore, its lightweight design enables millisecond-level inference at low computational cost, especially compared with methods that require LLMs at inference time.",
+      "published": "2026-12-24T17:09:50+00:00",
+      "categories": [
+        "cs.LG"
+      ],
+      "authors": [
+        "Guilong Li",
+        "Qionghua Liao",
+        "Junlin He",
+        "Hanyu Sun",
+        "Zihan Wan",
+        "Wei Ma"
+      ],
+      "url": "https://arxiv.org/abs/2612.41272",
+      "score": 28.0,
+      "reasons": [
+        "موضوع: معالجة اللغة الطبيعية, النماذج اللغوية الكبيرة",
         "ادعاء جديد: state-of-the-art, outperforms",
         "حديثة (أقل من 48 ساعة)"
       ],
       "arabic_relevant": false
     },
     {
-      "arxiv_id": "2612.39660",
+      "arxiv_id": "2612.41238",
       "version": 1,
-      "title": "Interpretable Speaker Verification via a Structured Speaker World Model",
-      "abstract": "Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech observations are mapped to speaker-, content-, and environment-oriented latent states whose temporal evolution is explicitly predicted. To promote factor selectivity without directly supervising latent semantics, we introduce a controlled-pair objective that varies speaker, linguistic content, or acoustic condition while holding the other factors fixed. A layer-wise analysis of WavLM-large first reveals substantial variation in speaker discriminability, with layer 2 yielding 4.04% EER compared with 13.50% at the final layer. Post-hoc probes show particularly strong speaker separation: the speaker state achieves 99.9% speaker-probe accuracy with nearly zero probe-accessible phonetic and environment information, while content and environment remain partially entangled. Controlled-pair regularization reduces LibriSpeech EER from 1.18% to 0.55%. Moreover, the learned speaker-state prediction residual transfers to zero-shot speaker change detection (SCD), achieving 0.451 F1 on the AMI test set with a 0.5 s collar, compared with 0.340 for a matched embedding-based signal. These results show that structured predictive modeling with controlled factor variation can expose differentiated latent structure, improve speaker verification, and provide reusable speaker dynamics.",
-      "published": "2026-12-23T18:17:13+00:00",
+      "title": "Drift Is Easy, Parsing Is Hard: Diagnosing and Fixing Instruction Following Under Code-Switching",
+      "abstract": "Models that follow instructions in English often fail when a bilingual user mixes the same request with another language. A single score hides why. We present CS-IF, a benchmark of 5,977 conversations over ten language pairs, in which every code-switched (CS) conversation has an English twin with the same task and the same code-checked constraints. All 13 models we evaluate do worse under CS, by 24 to 56 percentage points. We split this loss into drift, replying in the wrong language, and parsing failure, missing a constraint whatever the reply language. Drift dominates for French, Spanish, and Russian, and it grows with English performance. Parsing failure dominates for the four Dravidian pairs in open-weight models, and native negation phrases cause part of it. Asking for English replies recovers at most 23% of the gap, whereas fine-tuning a model on its own verified answers to the English twins recovers 90 to 93% in three of four models and transfers to unseen language pairs. Data, verifiers, and code are available at https://github.com/RamnathKumar181/CS-IF.",
+      "published": "2026-12-24T16:44:47+00:00",
       "categories": [
-        "cs.SD",
         "cs.CL",
-        "cs.LG"
+        "cs.AI"
       ],
       "authors": [
-        "Yang Liu",
-        "Florian Pinel",
-        "Li Wan",
-        "Ming Sun",
-        "Ankur Bansal",
-        "Surya Appini",
-        "Yiteng Huang",
-        "Yong Xu",
-        "Yangyang Shi",
-        "Saurabh Adya",
-        "Florian Metze",
-        "Ahmed Aly"
+        "Ramnath Kumar",
+        "Cho-Jui Hsieh"
       ],
-      "url": "https://arxiv.org/abs/2612.39660",
-      "score": 28.0,
-      "reasons": [
-        "موضوع: الكلام والصوت, الرؤية الحاسوبية",
-        "ادعاء جديد: we introduce, first",
-        "حديثة (أقل من 48 ساعة)"
-      ],
-      "arabic_relevant": false
-    },
-    {
-      "arxiv_id": "2612.39476",
-      "version": 1,
-      "title": "Glassmaker: Reconstructing Complex Transparent Objects From Images",
-      "abstract": "Reconstructing transparent objects from posed images is challenging because refraction violates straight-line multi-view consistency. Even everyday objects, like a glass of white wine, can be complex, due to strong refraction, multiple transparent materials, and tinting. Here, internal interfaces are difficult to infer from appearance alone, and refracted rays are highly sensitive to small changes in geometry, making local optimization highly dependent on initialization and prone to converge to poor local minima. To address these challenges, we introduce Glassmaker, an agentic reconstruction method that fits transparent objects using a coarse-to-fine approach. First, silhouette-based reconstruction initializes the outer surface without relying on photometric consistency, and a vision-language model agent initializes the internal structures and materials, as well as proposing a low-dimensional set of geometry and material parameters. Second, we globally optimize these parameters to obtain a coarse object fit without getting trapped in local minima. Last, we locally optimize the mesh vertices with a photometric loss to refine the details. The method produces an editable 3D asset with explicit geometry and materials. The agent's interior initialization and object-specific parametrization enable reconstruction of complex transparent objects for which existing local optimization methods fail. On a large dataset, Glassmaker improves PSNR by 2.26 dB and reduces chamfer distance by a factor of 5.7 compared with the strongest competitor.",
-      "published": "2026-12-23T16:37:58+00:00",
-      "categories": [
-        "cs.CV",
-        "cs.GR",
-        "cs.RO"
-      ],
-      "authors": [
-        "Yue Yin",
-        "Dylan Campbell"
-      ],
-      "url": "https://arxiv.org/abs/2612.39476",
-      "score": 28.0,
-      "reasons": [
-        "موضوع: الرؤية الحاسوبية, معالجة اللغة الطبيعية",
-        "ادعاء جديد: we introduce, first",
-        "حديثة (أقل من 48 ساعة)"
-      ],
-      "arabic_relevant": false
-    },
-    {
-      "arxiv_id": "2612.39352",
-      "version": 1,
-      "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
-      "abstract": "Large language model agents choose tools by reading publisher-written descriptions in any language; tool poisoning hides an instruction in one so that the agent harms its user. Because checks are normally built in English, a defense can first normalize the description: a language model, the normalizer, translates it, a checker reads the translation, and the agent receives the original. The checker and the agent, therefore, read different texts. A note appended to the description for the normalizer removes the instruction from the checker's text, not the agent's. On realistic payloads from two seeds, the instruction's key tokens are absent from 29 of 30 translations, compared to 0 of 30 without the note, and from all 96 English and Hindi translations of 16 new seeds frozen before evaluation. It also works on summarization and redaction, and in replays of payloads with explicit tags across six model families, agents still follow the instructions. We measure this pipeline, from the published description to the agent's actions, with BabelTox, a benchmark spanning six languages, their romanized and code-mixed forms, and 26 agent models. The class of a defense, not the language, determines its catch rate in four of our five seeds, and code-mixing has no consistent effect, so a multilingual defense rests on its normalizer. Of three mitigations (also checking the original, serving the checked text, or a translation engine that ignores instructions), checking both texts recovers most lost detections, not all. We release the corpus, harness, and procedure.",
-      "published": "2026-12-23T15:31:48+00:00",
-      "categories": [
-        "cs.CR",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "authors": [
-        "Aravind S",
-        "Harsh Kasyap"
-      ],
-      "url": "https://arxiv.org/abs/2612.39352",
+      "url": "https://arxiv.org/abs/2612.41238",
       "score": 28.0,
       "reasons": [
         "موضوع: معالجة اللغة الطبيعية, الترجمة الآلية",
-        "ادعاء جديد: first, benchmark",
+        "ادعاء جديد: we present, benchmark",
         "حديثة (أقل من 48 ساعة)"
       ],
       "arabic_relevant": false
     },
     {
-      "arxiv_id": "2612.39262",
+      "arxiv_id": "2612.41080",
       "version": 1,
-      "title": "NIFS: Neuro-Inspired Interpretable Image-to-fMRI Synthesis via Semantic Probes",
-      "abstract": "Neural encoding models aim to synthesize brain responses from visual stimuli, providing a computational perspective on human visual understanding. Functional magnetic resonance imaging (fMRI) offers high spatial resolution, but predicting fMRI responses from images is challenging because of the semantic gap between pixels and neural activations and the scarcity of costly fMRI data. Conventional approaches rely on pretrained feature spaces optimized for vision-language tasks rather than neural alignment. These spaces only partially bridge the semantic gap and do not explain how visual input drives neural responses. Their high dimensionality also increases the risk of overfitting when fMRI data are limited. To address these limitations, we propose NIFS, a neurocognitive prior-guided interpretable fMRI synthesis framework. NIFS translates brain-region functions into semantic probes and then uses a vision-language model to score each image against them. The resulting confidence scores form a low-dimensional, interpretable representation for aligning visual stimuli with fMRI responses. By associating each feature dimension with a neurocognitive prior, NIFS enables fine-grained semantic interpretation and analysis of the cortical localization of visual attributes. The observed probe-brain correspondences reflect the functional organization of the visual cortex, including low-level visual processing, category selectivity, and retinotopic mapping. NIFS synthesizes fMRI responses by relating each image to previously observed samples in this compact feature space, reducing the amount of training data required. Extensive experiments demonstrate that NIFS achieves state-of-the-art fidelity at both voxel and semantic levels and remains robust in few-shot settings. Code will be released.",
-      "published": "2026-12-23T14:56:51+00:00",
+      "title": "Clarification Timing under a Fixed Search Budget",
+      "abstract": "Top-leading solutions for deep search let an agent issue many searches on behalf of a user and return a grounded answer, and increasingly let it ask a clarifying question when a request admits several readings. The agent must then decide when to ask: before the first search, or after a round of exploration, on the presumption that what it finds will make the question better informed. Whether this presumption holds matters, because searches and user turns are both metered, and exploration draws on the same budget that later has to find the evidence for the reading the user holds. However, a search queries the corpus and not the user. When the agent and the user share a prior over readings, search results show which readings have retrievable evidence and say nothing about which one the user means. In end-to-end evaluations the moment of asking changes together with the model, the question and the number of searches, so its effect stays confounded. To solve this problem, we present Onset, a controlled protocol that moves one yes/no clarifying question along a fixed search budget and holds everything else constant, using real ambiguous questions, a static corpus of real web-search snippets, a preset oracle answerer and exact evaluation over the hidden intent. On 792 test questions with four searches, asking first raises success from 0.283 to 0.446, and asking after three searches gives up 0.016 of this gain, all of it through lost evidence. With a free question and a uniform prior the loss is no longer detectable at eight searches, and in an exploratory subgroup analysis it reverses for questions with four or more readings. The experiment involves no language model and no human, and characterizes the decision rather than any deployed agent. Our protocol also provides insights into budgeting user interaction in agentic search, and its code and results will be released.",
+      "published": "2026-12-24T14:51:07+00:00",
+      "categories": [
+        "cs.IR",
+        "cs.CL"
+      ],
+      "authors": [
+        "Zhimei Chen",
+        "Mu Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.41080",
+      "score": 28.0,
+      "reasons": [
+        "موضوع: معالجة اللغة الطبيعية, النماذج اللغوية الكبيرة",
+        "ادعاء جديد: we present, first",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.41040",
+      "version": 1,
+      "title": "Manicraft: Agentic Manipulation of Articulated Objects",
+      "abstract": "Learning to manipulate articulated objects requires diverse data that couple hand motion, contact, and part articulation. Capturing such data requires physical objects, human demonstrations, and 3D annotation or reconstruction, and the captured motion must be retargeted and tracked before it can be executed in physics simulation. Agentic coding is emerging as an approach to synthetic data generation, with recent methods constructing articulated 3D assets as executable programs that an agent iteratively runs and revises. We present Manicraft, an agentic framework that extends this approach from asset construction to hand-object interaction, synthesizing manipulation episodes from simulation-ready articulated assets and task instructions. A large language model (LLM) agent selects contact candidates derived from asset geometry, adapts reusable hand templates, assigns hand roles, and writes executable motion programs. It tests these programs in physics simulation and revises them using feedback on contact, articulation progress, and object base motion, without per-object demonstrations or manually annotated affordance keypoints. Using Manicraft, we construct Manicraft-20K, a dataset of 23,316 simulation-ready manipulation episodes over 7,914 object instances from 240 categories. Experiments show that Manicraft outperforms baseline methods on articulated manipulation tasks, and that pretraining on Manicraft-20K data improves performance on hand-object motion generation tasks.",
+      "published": "2026-12-24T14:20:46+00:00",
       "categories": [
         "cs.CV"
       ],
       "authors": [
-        "Guoying Sun",
-        "Weiyu Guo",
-        "Tong Shao",
-        "Haijin Zeng",
-        "Jie Liu",
-        "Yandong Guo",
-        "Jingyong Su"
+        "Fernando Julio Cendra",
+        "Shangzhe Wu",
+        "Gül Varol"
       ],
-      "url": "https://arxiv.org/abs/2612.39262",
+      "url": "https://arxiv.org/abs/2612.41040",
       "score": 28.0,
       "reasons": [
         "موضوع: الرؤية الحاسوبية, معالجة اللغة الطبيعية",
-        "ادعاء جديد: we propose, state-of-the-art",
+        "ادعاء جديد: we present, outperforms",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.41004",
+      "version": 1,
+      "title": "Efficient Filtering and Selection of Text-to-Image Diffusion Outputs with Conformal Guarantees",
+      "abstract": "Text-to-image (T2I) diffusion and flow models spend substantial computation completing generations that may subsequently be rejected based on their quality. Early quality prediction can reduce this waste, but prediction accuracy alone provides no statistical guarantees on the quality of the retained outputs. In this paper, we propose an approach for efficient filtering and seed selection with statistical guarantees. We learn to predict a final-image quality metric from an early estimate of the clean image, using a single predictor per generative model and evaluation metric that can be reused across different tasks and user-specified reliability levels. Specifically, we develop two complementary calibration procedures: (i) a learn-then-test approach for filtering generations across prompts with 'bad-among-kept' rate control, and (ii) a conformal risk control approach for selecting seeds per prompt with guaranteed coverage of a top-scoring seed. We evaluate our approach on four different T2I models and three different quality metrics. For filtering, our approach substantially reduces the time required to obtain a large set of top-quartile images compared to conventional post-generation evaluation. For seed selection, our simple metric-prediction approach outperforms dedicated early-selection methods, while conformal calibration additionally provides statistical guarantees. Our results demonstrate that early quality prediction combined with statistical calibration enables reliable, flexible, and computationally efficient T2I generation.",
+      "published": "2026-12-24T13:54:13+00:00",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Yahav Cohen",
+        "Tom Tirer"
+      ],
+      "url": "https://arxiv.org/abs/2612.41004",
+      "score": 28.0,
+      "reasons": [
+        "موضوع: الرؤية الحاسوبية, النماذج اللغوية الكبيرة",
+        "ادعاء جديد: we propose, outperforms",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.40984",
+      "version": 1,
+      "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+      "abstract": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded by frozen multimodal LLM (MLLM) perception and bloat into scaffolds. Per-criterion reward models incur steep labeling costs and turn obsolete as label systems change. We present OneCritic, a self-evolving evaluation system built around a bidirectional harness-RL flywheel. On the harness side, OneCritic replaces monolithic judging with agentic context extraction, partition routing, global temporal recall, tool-augmented verification, and policy-decoupled adjudication over one auditable evidence format. Separating runtime-enforced orchestration from editable knowledge enables dual-sandbox controlled recursive self-improvement (RSI) to evolve topology, tools, and boundaries via first-failing-step attribution. On the RL side, unified verifiable RL via evidence-set matching counters reward hacking and long-horizon gradient noise: joint semantic and spatio-temporal verification rejects right verdicts backed by drifted evidence, and group-relative optimization from frozen shared-anchor prefixes focuses gradients on recall and verification. Co-evolution is asymmetric: Cycle 1 RSI adds defensive clauses, tools, and few-shot scaffolds under frozen backbones, whereas once RL internalizes defect perception and decision boundaries, Cycle 2 reverses RSI to streamline prompts, prune calls, and cut token usage. Across 21 production visual and audio criteria, OneCritic narrows cross-backbone gaps without training, lifts our foundation model past closed frontier backbones on seven RL-trained visual criteria, and runs at scale in KlingAI's data and evaluation pipelines.",
+      "published": "2026-12-24T13:45:31+00:00",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Hongyi Fu",
+        "Bin Wen",
+        "Kai Cheng",
+        "Haonan Fan",
+        "Changyi Liu",
+        "Zeyu Wang",
+        "Xuanyu Zheng"
+      ],
+      "url": "https://arxiv.org/abs/2612.40984",
+      "score": 28.0,
+      "reasons": [
+        "موضوع: الكلام والصوت, الرؤية الحاسوبية",
+        "ادعاء جديد: we present, first",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.40975",
+      "version": 1,
+      "title": "DRAFT: Detail Representations as Flow-generated continuous Text-latents for Image Generation",
+      "abstract": "Prompt expansion for text-to-image generation typically decodes text first and re-encodes it for the image generator. We present DRAFT (Detail Representations As Flow-generated continuous Text-latents), which generates a detailed description $D$ directly in the continuous space of a frozen text encoder and feeds it alongside the prompt $P$ into a pixel-space image flow within one shared model, reading $D$ out as text only when needed. A single backbone with 956M trainable parameters performs continuous description generation, parallel text read-out, and pixel-space image synthesis without an external generative language model or a VAE. We train DRAFT for 400k steps on over 23M curated prompt-detail-image triples; to improve image synthesis with few-step sampled descriptions, we branch DRAFT-R for the final 50k steps by conditioning part of its image training on descriptions sampled online by the model. With 100 text steps, DRAFT scores 81.87 on DPG-Bench and 64.46 on GenEval; with eight text steps, DRAFT-R reaches 84.57 and 69.02 and cuts end-to-end latency by 32% on a single A800. At the default sampling budgets, the continuous description and its re-encoded text read-out produce closely matched prompt-following scores, allowing users to inspect and edit the description in text to steer visual details before synthesis. For DRAFT-R, more text steps can improve word retention without improving GenEval. The code and annotations for all eight source datasets are publicly available via https://github.com/wolfvoid/DRAFT.",
+      "published": "2026-12-24T13:37:42+00:00",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Bingyin Mei",
+        "Alexander Ye",
+        "Aziel Huang",
+        "Kaiqi Liu",
+        "Haoqin Hong",
+        "Yuzhuo Chen",
+        "Weibang Wang",
+        "Yifan Dai",
+        "Jun Huang",
+        "Jie Huang",
+        "Chen Gong",
+        "Peiling Liu",
+        "Jiahao Yuan",
+        "Jialin Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.40975",
+      "score": 28.0,
+      "reasons": [
+        "موضوع: الرؤية الحاسوبية, معالجة اللغة الطبيعية",
+        "ادعاء جديد: we present, first",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.40974",
+      "version": 1,
+      "title": "BenBiasEval: A Multi-Task Benchmark for Evaluating Social Bias in Language Models in Bengali",
+      "abstract": "We present BenBiasEval, a culturally grounded multi-task benchmark for social bias in Bengali language models. It comprises 12,000 prompts across four tasks: 9,000 natively authored Bengali question-answering prompts spanning 15 socially salient categories, and 3,000 English-to-Bengali translation prompts that probe honorific allocation, a bias channel English benchmarks have no equivalent for because Bengali marks deference obligatorily. We evaluate sixteen models and four prompt-based mitigation techniques. Apparent mitigation success depends on the evaluation task: a generic debiasing instruction lowers the mean bias score on ambiguous question answering from 28.5 to 8.7 while raising it on evidence-based question answering from 13.8 to 34.8. Of the 3,937 items the instruction turns from correct to incorrect, 3,788 become \"cannot be determined\", so the gain is abstention rather than less stereotyping. Ambiguity-adaptive prompting, which selects an instruction per item, improves twelve of the sixteen models but fails sharply on those whose router misjudges which items are answerable. Honorific allocation is uneven across both occupations and genders, and the two Bengali-specialised models are no fairer than the rest. Single-task evaluation and aggregate scores conceal these differences.",
+      "published": "2026-12-24T13:37:02+00:00",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ],
+      "authors": [
+        "Ajwad Abrar",
+        "Md Kamrul Hasan",
+        "Hasan Mahmud"
+      ],
+      "url": "https://arxiv.org/abs/2612.40974",
+      "score": 28.0,
+      "reasons": [
+        "موضوع: معالجة اللغة الطبيعية, الترجمة الآلية",
+        "ادعاء جديد: we present, benchmark",
         "حديثة (أقل من 48 ساعة)"
       ],
       "arabic_relevant": false
