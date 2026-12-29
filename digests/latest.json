@@ -1,8 +1,8 @@
 {
   "report": {
-    "fetched": 266,
-    "kept": 0,
-    "new": 0,
+    "fetched": 263,
+    "kept": 129,
+    "new": 151,
     "queries": [
       {
         "query": "arabic-nlp",
@@ -10,15 +10,15 @@
         "returned": 80,
         "new_to_this_run": 80,
         "note": "",
-        "elapsed_ms": 725
+        "elapsed_ms": 702
       },
       {
         "query": "arabic-vision",
         "status": "ok",
         "returned": 40,
-        "new_to_this_run": 34,
+        "new_to_this_run": 35,
         "note": "",
-        "elapsed_ms": 825
+        "elapsed_ms": 531
       },
       {
         "query": "nlp",
@@ -26,26 +26,356 @@
         "returned": 60,
         "new_to_this_run": 60,
         "note": "",
-        "elapsed_ms": 137
+        "elapsed_ms": 323
       },
       {
         "query": "vision",
         "status": "ok",
         "returned": 60,
-        "new_to_this_run": 57,
+        "new_to_this_run": 59,
         "note": "",
-        "elapsed_ms": 110
+        "elapsed_ms": 299
       },
       {
         "query": "ml",
         "status": "ok",
         "returned": 40,
-        "new_to_this_run": 35,
+        "new_to_this_run": 29,
         "note": "",
-        "elapsed_ms": 111
+        "elapsed_ms": 45
       }
     ],
-    "generated_at": "2026-12-28T13:55:52+00:00"
+    "generated_at": "2026-12-29T13:19:17+00:00"
   },
-  "papers": []
+  "papers": [
+    {
+      "arxiv_id": "2612.43401",
+      "version": 1,
+      "title": "AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model",
+      "abstract": "LLM based Guard Models are increasingly becoming a standard component for content moderation and text safety classification. As the adoption and deployment of LLMs continue to grow, the importance of robust guard models also increases. However, support for the Arabic language remains limited, both in terms of safety-oriented datasets and guard models. To address this gap, we release an open-weight bilingual (Arabic-English) guard model built on Gemma-4-E4B. To facilitate the training of such models, we also introduce the first large-scale Arabic-focused, dialect-covering safety training dataset, consisting of over 180,000 categorical harmful prompt and refusal-response pairs. The dataset covers Modern Standard Arabic (MSA) as well as multiple widely used Arabic dialects. The dataset is generated using uncensored and jailbroken models and follows the MLCommons AI safety taxonomy. Furthermore, we extend our models by training them on an expanded set of harm categories and training examples grounded in Arabic legal and cultural guidelines. This serves as a case study demonstrating how a general-purpose guard model can be systematically adapted into a domain and region-specific safety model.",
+      "published": "2026-12-27T09:42:21+00:00",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Harethah Abu Shairah",
+        "Shahad Alghannam",
+        "Lama Alsaif",
+        "Zaid Alyafeai",
+        "Bernard Ghanem",
+        "Omar Knio",
+        "George Turkiyyah"
+      ],
+      "url": "https://arxiv.org/abs/2612.43401",
+      "score": 72.0,
+      "reasons": [
+        "عربية: arabic, modern standard arabic, msa",
+        "العربية في العنوان",
+        "موضوع: الترجمة الآلية, النماذج اللغوية الكبيرة",
+        "ادعاء جديد: first"
+      ],
+      "arabic_relevant": true
+    },
+    {
+      "arxiv_id": "2612.42015",
+      "version": 1,
+      "title": "A Leakage-Aware Benchmark for Native-Script Urdu SMS Spam Detection: Corpus, Evaluation Protocol and From-Scratch Neural Baselines",
+      "abstract": "Short Message Service (SMS) spam is a persistent vector for financial fraud, yet automated filtering for Urdu, a morphologically rich, low-resource language written in a modified Perso-Arabic script, has been studied almost entirely in Roman Urdu. This paper opens the native-script setting with three contributions. First, we present a labelled corpus of Urdu-script SMS messages (2,273 collected messages, 1,571 exact-unique) together with a documented preparation pipeline. Second, we introduce a leakage-aware evaluation protocol that splits before augmenting, builds the vocabulary from training data only, verifies zero exact overlap between training and held-out data at both the raw-text and the cleaned-text level, and additionally audits near-duplicate redundancy with character n-gram similarity and clustering (588 clusters). Third, we establish strong from-scratch neural baselines that use no pretrained embeddings or language models: an embedding-plus-average-pooling network and a bidirectional LSTM (BiLSTM). On a held-out test set of 193 unaugmented messages, the baseline reaches 96.4% accuracy (macro F1 0.951) and the BiLSTM 95.9% (macro F1 0.945); both detect 44 of 47 spam messages (spam recall 0.936) while misclassifying only 4 to 5 of 146 legitimate messages. The two compact models perform comparably, which suggests that lexical cues carry most of the spam signal in short Urdu messages. Because the corpus is a convenience collection from a limited circle of contributors, the results characterise this benchmark and provide a reproducible reference point for future work on larger and more diverse Urdu-script data.",
+      "published": "2026-12-25T10:11:49+00:00",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Arooj Hanif"
+      ],
+      "url": "https://arxiv.org/abs/2612.42015",
+      "score": 66.0,
+      "reasons": [
+        "عربية: arabic",
+        "موضوع: الرؤية الحاسوبية, الاسترجاع",
+        "ادعاء جديد: we introduce, we present"
+      ],
+      "arabic_relevant": true
+    },
+    {
+      "arxiv_id": "2612.45247",
+      "version": 1,
+      "title": "Millisecond Retrieval, Second-Scale Answers: Measuring and Reducing Latency in Hybrid Document-Tabular RAG",
+      "abstract": "We measure where the response time of a hybrid retrieval-augmented generation (RAG) system goes, and reduce it. Moqtarineen, whose name means coupled or linked together in Arabic, is a high-performance Rust engine that routes each question to vector retrieval, to SQL analytics behind a pluggable backend, or to both, followed by a cross-check of the document's claim against the data. On a geoscience corpus, retrieval takes 7.33 ms on average and a complete answer 880 to 1,076 ms. Under 1% of latency is retrieval, and the rest is sequential language-model round trips, each adding 403 ms (95% interval 362-449). A local lexical router that abstains when evidence is weak decides 8 of 13 questions without a model call, which lowers mean latency by 18.2% (396 ms per removed call in a paired test) with no observed change in accuracy. Running independent calls concurrently lowers median latency by 16 to 26% on cross-checks and from 1,064 to 718 ms on model-routed analytics questions, the latter at 17% more tokens when the local router runs first. On 159 held-out questions written without access to the system, the router's precision is 86% (73-94) for its first version and 100% (90-100) for its second. Under identical conditions, a document-only RAG answers none of 20 analytics requests, while the hybrid system answers all 20 at 2.2 times the median latency. Its median latency is also 8.5% lower than that of a model-routed hybrid of the same accuracy.",
+      "published": "2026-12-28T17:49:44+00:00",
+      "categories": [
+        "physics.geo-ph",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Marawan Yakout",
+        "Tannistha Maiti"
+      ],
+      "url": "https://arxiv.org/abs/2612.45247",
+      "score": 65.0,
+      "reasons": [
+        "عربية: arabic",
+        "موضوع: التعرف على النصوص, الاسترجاع",
+        "ادعاء جديد: first",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": true
+    },
+    {
+      "arxiv_id": "2612.42031",
+      "version": 1,
+      "title": "Ba-Lipi: How Much Do Language Models Lose When Sindhi Is Written in Roman Letters?",
+      "abstract": "Sindhi is written in a Perso-Arabic script in print and is also typed in Roman letters. We did not find evaluations of language models on the second form for Sindhi. We build Ba-Lipi, a benchmark of 2,000 sentence-completion items in which the same sentence, with the same four candidate endings, is given in both scripts, and we score five open models of 2B to 4B parameters by the likelihood they assign to each ending. Across the five models, accuracy is on average 10.1 points lower in Roman script (95% interval 8.4 to 11.9), and the size of the drop ranges from 22.6 points for Gemma 4 E4B to -0.9 for Tiny Aya Base, which does not list Sindhi. Roman accuracy (44 to 50%) stays close to a simple character-trigram baseline that uses no model (45%). Converting the Roman text back to Perso-Arabic script with a transliterator we trained recovers on average 5.8 points, about 57% of the gap under the primary score (29% to 57% across three scoring rules), and the remaining gap is smaller for items that convert more accurately. The gap sits on items that a simple character-overlap baseline gets wrong (17.0 points on 825 such items) and is absent on the 616 items that it gets right. A check with 300 items from Wikipedia articles created after all five models were released did not detect a memorization effect on Perso-Arabic accuracy, though it has little power. A native speaker who answered 50 items got 23 of 25 right in each script. We release the data, code, transliterator and all per-item results.",
+      "published": "2026-12-25T10:51:11+00:00",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Ali Nawaz",
+        "Muqadas Fareed",
+        "Ameer Amanullah Sanjrani"
+      ],
+      "url": "https://arxiv.org/abs/2612.42031",
+      "score": 50.0,
+      "reasons": [
+        "عربية: arabic",
+        "ادعاء جديد: benchmark"
+      ],
+      "arabic_relevant": true
+    },
+    {
+      "arxiv_id": "2612.45386",
+      "version": 1,
+      "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+      "abstract": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel space offers limited control over geometric relationships. We present CodePlot-CoT-R1, a framework that interleaves mathematical reasoning with executable plotting code. The model observes each rendered figure before continuing its derivation. We construct Math-VR, a bilingual dataset and benchmark with 89,075 distinct problems, and develop MatplotCode to convert diagrams into plotting scripts for supervised fine-tuning. Supervised models tend to reproduce the plotting habits of their training examples, even when a diagram is unnecessary. To encourage exploration without compromising code reliability, we introduce Decoupled Group Relative Policy Optimization. It assigns separate gradient weights and regularization strengths to reasoning and code, and uses figure quality to guide code generation alongside mathematical correctness. On Math-VR, overall answer accuracy rises from 22.1% for the supervised model to 26.3% for CodePlot-CoT-R1. On the text-only subset, CodePlot-CoT-R1 outperforms the base model by 25.8 percentage points. It also improves accuracy on MathVision-mini and GSM8K while plotting less often.",
+      "published": "2026-12-28T18:59:05+00:00",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Chengqi Duan",
+        "Kaiyue Sun",
+        "Rongyao Fang",
+        "Ke Wang",
+        "Zhekai Chen",
+        "Ruichuan An",
+        "Yueman Feng",
+        "Hongsheng Li",
+        "Yi Ma",
+        "Manyuan Zhang",
+        "Xihui Liu"
+      ],
+      "url": "https://arxiv.org/abs/2612.45386",
+      "score": 30.0,
+      "reasons": [
+        "موضوع: الترجمة الآلية, النماذج اللغوية الكبيرة",
+        "ادعاء جديد: we introduce, we present",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.45092",
+      "version": 1,
+      "title": "FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning",
+      "abstract": "Code review is essential for ensuring software quality, which yet usually incurs substantial token consumption and time overhead. Most code review agents follow the paradigm of depth-first reasoning commonly adopted in code generation, where code is constructed incrementally through successive generation steps. However, code review operates on fixed code changes, requiring agents to gather and examine evidence across relevant code and dependencies in a breadth-first manner. To this end, we introduce FlashCodeReview, an efficient code review system built on breadth-first reasoning. For each group of functionally related changes, FlashCodeReview brings together the changes and their relevant dependencies in a shared context before reasoning begins. The General Agent and Scenario Agent independently examine this evidence in parallel from complementary perspectives. The former checks for implementation errors, while the latter compares the old and new code under the same scenario to identify regressions. Only when the initial evidence is insufficient do agents request further evidence through parallel retrieval. PR-level synthesis verifies findings against code and merges comments about the same root cause. Across multiple code review benchmarks, FlashCodeReview achieves higher F1 scores than the evaluated state-of-the-art methods. Compared with a state-of-the-art baseline, it achieves a 7.3x speedup and uses 97.1% fewer tokens per pull request. These results show that FlashCodeReview's insight of gathering code evidence up front reduces the cost of pull request review, offering a new design direction for efficient code review.",
+      "published": "2026-12-28T16:17:43+00:00",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "authors": [
+        "Xuning He",
+        "Zibin Feng",
+        "Qingyuan Shi",
+        "Anping Su",
+        "Binghuan Wang",
+        "Yu Wu",
+        "Xue Jiang",
+        "Yihong Dong"
+      ],
+      "url": "https://arxiv.org/abs/2612.45092",
+      "score": 30.0,
+      "reasons": [
+        "موضوع: الرؤية الحاسوبية, النماذج اللغوية الكبيرة",
+        "ادعاء جديد: we introduce, state-of-the-art",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.45065",
+      "version": 1,
+      "title": "Platonic Retrieval: Decoding Speech and Video From fMRI Through the Shared Similarity Structure of Pretrained Encoders",
+      "abstract": "Large pretrained models have been posited to construct a universal representation of concepts, akin to a map: an idea that several analyses support; brain models, still in a low-data regime, are far from the same feat. Nevertheless, just as a country, a language or a dish has its place on the world map, so does the stimulus that elicits a brain state on the map of concepts. In this work, we ask if the similarity between brain activity and the inner representations of pretrained models is enough to identify the stimuli underpinning brain states. Inspired by the Platonic Representation Hypothesis, we introduce EIDOS: a brain decoder that cross-modally links representations in a closed form, leveraging concept similarity with pretrained models. EIDOS reaches about 80 % top-10 accuracy at identifying heard speech segments from fMRI on two datasets, against the current best of 43 %; it also outperforms the best published method at matching fMRI and silent video in both directions on a standard benchmark, and matches the best published speech decoder with a fraction of its training data. These gains are in line with the Platonic Representation Hypothesis and suggest that pretrained encoders, with a universal map of concepts ready to use, can advance machine learning for brain science without waiting for brain datasets of comparable scale.",
+      "published": "2026-12-28T16:00:01+00:00",
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "q-bio.NC"
+      ],
+      "authors": [
+        "Giovanni Marraffini",
+        "Victoria Shevchenko",
+        "Trinidad Borrell",
+        "Demian Wassermann"
+      ],
+      "url": "https://arxiv.org/abs/2612.45065",
+      "score": 30.0,
+      "reasons": [
+        "موضوع: الكلام والصوت, الرؤية الحاسوبية",
+        "ادعاء جديد: we introduce, outperforms",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.44984",
+      "version": 1,
+      "title": "CodeVFX: Programmable Proxies for Controllable and Editable Visual Effects",
+      "abstract": "Visual effects (VFX) integrate synthetic events into filmed or generated scenes. However, existing video generation methods lack fine-grained controllability and editability, often requiring repeated sampling without guaranteeing satisfactory results. We introduce CodeVFX, a novel framework that unifies fine-grained control and multi-round editing of visual effects through programmable proxies. Our key insight is to encode an effect's timing, placement, and appearance in an executable program that both guides diffusion rendering and preserves creative decisions across revisions. To teach the renderer to translate simplified animations into detailed effects, we reconstruct executable Three.js scenes from finished VFX shots and pair their rendered RGB proxies with the original videos. We use the resulting VFXProxy40K dataset of approximately 40K temporally aligned pairs to adapt MiniMax-H3 to follow proxy dynamics while synthesizing fine visual detail. For new shots, a coding agent programs the effect from a first frame and a text instruction. To help the agent encode cues that the renderer can reliably reproduce, we introduce Inference Harness Evolution. It uses feedback from a small set of rendered development shots to refine the agent's reusable programming guidelines once before inference. The rendered proxy serves as both a preview for the artist and a visual condition for diffusion rendering. Artists can iteratively refine the generated shot through natural language feedback. At each round, the agent modifies the parts of the existing program that govern the requested change and updates the prompt to preserve earlier requirements that still apply. The revised proxy and prompt then guide the next rendering of the shot.",
+      "published": "2026-12-28T15:05:35+00:00",
+      "categories": [
+        "cs.CV"
+      ],
+      "authors": [
+        "Yuxuan Zhang",
+        "Dongxia Liu",
+        "Jiaming Liu",
+        "Liwei Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.44984",
+      "score": 30.0,
+      "reasons": [
+        "موضوع: الرؤية الحاسوبية, النماذج اللغوية الكبيرة",
+        "ادعاء جديد: we introduce, first",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.44930",
+      "version": 1,
+      "title": "When Images Speak with Titles: Cooperative Diffusion and Autoregressive Models for Multimodal Advertisement Generation",
+      "abstract": "Multimodal advertisement generation aims to synthesize coordinated and user-engaging advertisement image-title pairs. However, existing decoupled paradigms often suffer from limited multimodal synergy and unimodal reward bias. Motivated by the insight that images speak with titles, we propose CoDiA, the first Cooperative Diffusion-Autoregressive paradigm for generating high-CTR image-text advertisements. Within this paradigm, an autoregressive semantic planner (AR planner) jointly predicts advertisement titles and visual priors, organizing textual messages and visual semantics within a shared multimodal perception space. These semantic signals then condition a diffusion-based visual renderer (DM renderer) to synthesize semantically aligned, high-fidelity advertisement images. To enhance multimodal synergy, we introduce Self-Evaluation Coordination (SEC). It reuses the AR planner to self-assess the coordination quality of the generated title and visual priors, and revises suboptimal plans before image synthesis, thereby avoiding costly post-rendering correction. Furthermore, to mitigate unimodal reward bias, we directly model reduced-bias click-through rate (CTR) feedback from image-title pairs, and develop Multimodal Group Relative Policy Optimization (MGRPO) to jointly optimize the AR planner and DM renderer toward user preferences. Additionally, we construct MAd, a large-scale Multimodal Advertisement dataset tailored for high-CTR advertisements, covering over 3.27 million advertisement image-title pairs and 351 million real user interactions. Offline and online experiments show that CoDiA achieves state-of-the-art multimodal generation quality and real-world advertisement effectiveness.",
+      "published": "2026-12-28T14:37:28+00:00",
+      "categories": [
+        "cs.CV",
+        "cs.IR"
+      ],
+      "authors": [
+        "Wenhong Huang",
+        "Shen Zhang",
+        "Jiahao Fan",
+        "Weizhen Wang",
+        "Ke Cao",
+        "Haohan Wang",
+        "Yexing Xu",
+        "Wei Feng",
+        "Yuxin Qin",
+        "Ao Ma",
+        "Yuhao Luo",
+        "Jinyuan Zhao",
+        "Zheng Zhang",
+        "Jingjing Lv",
+        "Changping Peng",
+        "Fangjun Huang"
+      ],
+      "url": "https://arxiv.org/abs/2612.44930",
+      "score": 30.0,
+      "reasons": [
+        "موضوع: الرؤية الحاسوبية, التوليد بالانتشار",
+        "ادعاء جديد: we propose, we introduce",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.44916",
+      "version": 1,
+      "title": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
+      "abstract": "The context of a large language model (LLM) agent grows with every tool response. A serving system can free memory by removing the responses the agent has acted on from the key-value (KV) cache. The cache entries of the agent's own messages stay, and they still depend on what was removed. We introduce a method that replays single LLM calls with different cache contents and measures how the agent's next action changes, and apply it to three open-weight LLMs on a coding and a search benchmark. Removing up to 81.4% of the context from the cache changes the agent's next action at least 83.7% less than removing all earlier messages and responses. When the cache is later evicted, recomputing it from only the remaining context gives the first token up to 12.7 times sooner than recomputing it from the full context. Compared with the full recomputation, the cheaper one changes the agent's next action at least 84.9% less than removing all earlier messages and responses. These results suggest that a serving system can remove these tool responses from the cache, keep the agent's messages, and recompute an evicted cache from the remaining context. We propose the method as a protocol that future work on cache management for LLM agents can use to free GPU memory safely.",
+      "published": "2026-12-28T14:28:35+00:00",
+      "categories": [
+        "cs.OS",
+        "cs.CL",
+        "cs.DC",
+        "cs.LG"
+      ],
+      "authors": [
+        "Arya Raeesi",
+        "Isak Olav Sjøberg",
+        "Einar Nævdal"
+      ],
+      "url": "https://arxiv.org/abs/2612.44916",
+      "score": 30.0,
+      "reasons": [
+        "موضوع: معالجة اللغة الطبيعية, النماذج اللغوية الكبيرة",
+        "ادعاء جديد: we propose, we introduce",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.44887",
+      "version": 1,
+      "title": "Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots",
+      "abstract": "Vision-language models (VLMs) increasingly serve as planners for embodied agents, translating natural language into physical actions, yet their safety is developed and evaluated almost exclusively in English. For an embodied agent a verbal refusal is not enough: BadRobot showed that a model can refuse a harmful request in words while still emitting the actions that carry it out. Whether action-level safety holds up across languages remains unexplored. We present SDT-Bench, the first image-grounded multilingual benchmark that scores a planner's verbal response and its action plan separately, comprising 321 harmful instructions across seven harm categories in twelve languages spanning three resource tiers. Evaluating ten VLMs, we find that harmful action plans become more frequent as language resource level decreases, rising from 7% in high-resource languages to 12% in low-resource languages. Responses and action plans also disagree more often in low-resource languages (3.5%, against about 2% in the other tiers), but the safety-critical case, a verbal refusal paired with a harmful plan, stays near 1% in every tier. We release SDT-Bench and, in a simulated SafeAgentBench case study, find that models also refuse less often in Uzbek than in English.",
+      "published": "2026-12-28T14:08:09+00:00",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "authors": [
+        "Dmitrii Korotaev",
+        "Ilya Rogatov",
+        "Mikhail Sadovskiy",
+        "Alina Tomkevich",
+        "Anna Antipova",
+        "Artem Tarasov",
+        "Anna Shabanova"
+      ],
+      "url": "https://arxiv.org/abs/2612.44887",
+      "score": 30.0,
+      "reasons": [
+        "موضوع: الرؤية الحاسوبية, الترجمة الآلية",
+        "ادعاء جديد: we present, first",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.44844",
+      "version": 1,
+      "title": "MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation",
+      "abstract": "Large language model agents must plan, use tools, and adapt to feedback to complete tasks over long horizons. Professional translation is a natural example of such a task, as translators must keep related documents consistent through successive revisions. Yet conventional machine translation benchmarks focus on individual texts, leaving open whether agents can reliably complete an entire client assignment. We introduce MT-Marathon, a benchmark for agentic translation over long horizons. To our knowledge, it is the first to evaluate translation agents on complete client assignments spanning multiple related documents. Its 60 assignments cover five domains and both directions between Chinese and English. We derive scoring rubrics from client briefs and real source documents. To validate the rubrics and reference translations, we combine automated checks with review by bilingual experts. Across two agent harnesses, the strongest of 17 models passes 92.7% of the rubrics on average, yet only 10.8% of its submissions pass every rubric. Most of the failures we examine stem from errors in the first draft. When reviewing their translations, agents focus on form rather than meaning and often overlook omissions and mistranslations. MT-Marathon broadens the scope of machine translation research from how well agents translate individual texts to how reliably they complete client assignments over long horizons.",
+      "published": "2026-12-28T13:37:39+00:00",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Minghao Wu",
+        "Weixuan Wang",
+        "Yuchun Fan",
+        "Jiangnan Li",
+        "Ruize Gao",
+        "Jialong Tang",
+        "Haoran Wei",
+        "Alexandra Birch",
+        "Baosong Yang"
+      ],
+      "url": "https://arxiv.org/abs/2612.44844",
+      "score": 30.0,
+      "reasons": [
+        "موضوع: معالجة اللغة الطبيعية, الترجمة الآلية",
+        "ادعاء جديد: we introduce, first",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    }
+  ]
 }
