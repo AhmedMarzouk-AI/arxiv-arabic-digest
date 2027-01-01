@@ -1,8 +1,8 @@
 {
   "report": {
-    "fetched": 262,
-    "kept": 124,
-    "new": 146,
+    "fetched": 252,
+    "kept": 119,
+    "new": 140,
     "queries": [
       {
         "query": "arabic-nlp",
@@ -10,361 +10,349 @@
         "returned": 80,
         "new_to_this_run": 80,
         "note": "",
-        "elapsed_ms": 726
+        "elapsed_ms": 842
       },
       {
         "query": "arabic-vision",
         "status": "ok",
         "returned": 40,
-        "new_to_this_run": 36,
+        "new_to_this_run": 35,
         "note": "",
-        "elapsed_ms": 403
+        "elapsed_ms": 363
       },
       {
         "query": "nlp",
         "status": "ok",
         "returned": 60,
-        "new_to_this_run": 60,
+        "new_to_this_run": 57,
         "note": "",
-        "elapsed_ms": 131
+        "elapsed_ms": 384
       },
       {
         "query": "vision",
         "status": "ok",
         "returned": 60,
-        "new_to_this_run": 57,
+        "new_to_this_run": 56,
         "note": "",
-        "elapsed_ms": 137
+        "elapsed_ms": 47
       },
       {
         "query": "ml",
         "status": "ok",
         "returned": 40,
-        "new_to_this_run": 29,
+        "new_to_this_run": 24,
         "note": "",
-        "elapsed_ms": 152
+        "elapsed_ms": 42
       }
     ],
-    "generated_at": "2026-12-31T12:53:23+00:00"
+    "generated_at": "2027-01-01T13:25:55+00:00"
   },
   "papers": [
     {
-      "arxiv_id": "2612.48898",
+      "arxiv_id": "2612.50554",
       "version": 1,
-      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
-      "abstract": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We introduce PAMPA, an open, multilingual release of 118M geolocated texts describing the Earth's surface. Its first component is a corpus of 99.9M sentences in 88 languages tied to 2.60M OpenStreetMap polygons, drawn from websites, Wikipedia and Wikivoyage articles along with mappers' descriptions. All sentences carry two land-use relevance labels from two small language models, chosen on a human-annotated benchmark, together with an English translation when not already in English and an embedding when the sentence is relevant for land use. Its second component describes 8.9M geotagged photos from eight online platforms through 17.8M captions from two vision-language models, along with their embeddings. On a spatially held-out set, text predicts EUNIS habitats and ESA WorldCover classes better than baselines that ignore the text in most settings considered. We also find that sentences labeled as relevant for land use carry more signal than others while translating text barely impacts performance. PAMPA is designed as a training dataset for geospatial VLMs with a broader open vocabulary and geographic coverage than existing datasets.",
-      "published": "2026-12-30T17:15:18+00:00",
+      "title": "When Does Synthetic Calligraphy Help? A Controlled Study of Transfer to Historical Arabic Text Recognition",
+      "abstract": "Synthetic text lines rendered from calligraphy fonts can ease the scarcity of annotated historical Arabic manuscripts, but reported benefits often rest on test sets that mix synthetic and real lines, on page-sharing splits or on weak baselines. We ask when synthetic calligraphy helps a recogniser read real historical Arabic, using the HICMA manuscript lines, the CalligraNet synthetic corpus and, as a zero-shot test, the Muharaf collection. We rebuild HICMA with a duplicate audit and a source-grouped split (in a random line-level split, 78.1% of test lines came from pages also represented in training; the audit identified 259 duplicate pairs, 57 with conflicting transcriptions), and compare training regimes at equal optimisation budgets with controls that fix the amount of data, the share of real lines and the style balance; uncertainty over pages and over seeds is separated, and paired contrasts are judged against an equivalence margin. With all 4,010 labelled lines, for TrOCR, adding 6,340 synthetic lines at the natural real-style mix met the +/-1 CER point equivalence criterion (-0.3 points, 95% CI [-0.9, 0.4]). For QARI-OCR, both comparisons of the style-balanced mixing recipe were inconclusive. At 8,000 steps, the TrOCR mixing recipe scored 5.0 CER points worse than real-only training and 9.5 points better than the size- and style-matched augmentation control. With 1,000 labelled lines synthetic data lowers TrOCR CER by 5.4 points [3.7, 7.3], whereas equal-volume augmentation does not, and on Muharaf it lowers CER by 5.6 to 11.0 points across the three budgets, although absolute error stays above 60%. We found no conclusive improvement in HICMA recognition from style or text matching, or from the image transformations tested. Feature distances separated domains but did not consistently explain the observed transfer effects.",
+      "published": "2026-12-31T14:13:41+00:00",
       "categories": [
         "cs.CV",
-        "cs.CL"
+        "cs.CL",
+        "cs.LG"
       ],
       "authors": [
-        "Noé Y. Flandre",
-        "Ananthu Aniraj",
-        "Roberto Interdonato",
-        "Hugo Riffaud de Turckheim",
-        "Sara Beery",
-        "Sylvain Lobry",
-        "Diego Marcos"
+        "Omar Ramadan",
+        "Tamara Fakih",
+        "Dana Kossaybati",
+        "Lynn Ariss",
+        "Taline Chehade",
+        "Mariette Awad"
       ],
-      "url": "https://arxiv.org/abs/2612.48898",
+      "url": "https://arxiv.org/abs/2612.50554",
+      "score": 73.0,
+      "reasons": [
+        "عربية: arabic",
+        "العربية في العنوان",
+        "موضوع: الرؤية الحاسوبية, التعرف على النصوص",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": true
+    },
+    {
+      "arxiv_id": "2612.50431",
+      "version": 1,
+      "title": "TARJMAN: An Algerian Dialect to Modern Standard Arabic Translation Corpus and Models",
+      "abstract": "Algerian Arabic (Darija) is widely spoken but has few parallel resources linking it to Modern Standard Arabic (MSA), which limits machine translation and access to formal content for its speakers. We present TARJMAN, a parallel corpus of 35,287 Darija-MSA sentence pairs (206,670 Darija and 214,617 MSA whitespace tokens, with short sentences of about six tokens on average). The pairs come from a crowdsourcing platform, public online text, existing academic resources, and translations produced by the authors; about 90% of them are human-translated. Because Darija is often written in Arabizi, we transliterate it into Arabic script and normalize the text, and we examine the effect of two normalization steps on a 5,000-pair subset. We fine-tune four models for Darija-to-MSA translation on an 80/10/10 split: AraT5, Adab, Qwen2-7B-Instruct, and Llama-3.2-3B-Instruct. AraT5 obtains the highest scores on the test set (BLEU 18.07, ChrF 40.31, ChrF++ 37.95), and Adab is very close (BLEU 17.81, ChrF 40.18, ChrF++ 37.94), while the two general-purpose LLMs score much lower (BLEU 3.35 and 4.37). The corpus is publicly released under the CC BY-NC 4.0 license at https://huggingface.co/datasets/TarjmanTeam/Tarjman_corpus.",
+      "published": "2026-12-31T13:05:20+00:00",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "authors": [
+        "Soumia Bouyahiaoui",
+        "Nesrine Abdelhak",
+        "Isra Benchoufi",
+        "Bouchra Manar Benkehil",
+        "Nihal Hocine"
+      ],
+      "url": "https://arxiv.org/abs/2612.50431",
+      "score": 69.0,
+      "reasons": [
+        "عربية: arabic, arabizi, modern standard arabic",
+        "العربية في العنوان",
+        "موضوع: الترجمة الآلية",
+        "ادعاء جديد: we present",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": true
+    },
+    {
+      "arxiv_id": "2612.50213",
+      "version": 1,
+      "title": "E-CONAN Framework for Evaluating Textual Generative Models",
+      "abstract": "Evaluating large language models (LLMs) remains a significant challenge, as conventional lexical evaluation metrics often fail to capture semantic equivalence and linguistic variations in generated text, while human evaluation remains costly, subjective, and difficult to scale. Building on our previous work introducing E-CONAN, a semantic evaluation framework initially developed for text simplification, this study extends the framework to a broader range of generative language tasks and investigates its applicability across different languages. E-CONAN leverages Large Language Models for Textual Entailment (TE) to assess semantic consistency between generated outputs and their corresponding reference texts. Based on this approach, the framework provides two complementary evaluation metrics: Logical Semantic Accuracy, a binary metric designed for assessing the semantic quality of generated outputs in production environments, and Soft Logical Semantic Logical Accuracy, a confidence-based optimization-oriented semantic evaluation metric for the training phase. To investigate the framework's generalizability beyond text simplification, we evaluated E-CONAN on two additional generative tasks: text summarization and question answering. Furthermore, experiments are conducted using both English and Arabic datasets to examine the framework's applicability across languages with different linguistic characteristics. The proposed metrics are also compared against conventional lexical evaluation measures and human judgments to assess their reliability in capturing semantic correctness. Experimental results demonstrate a correlation between the proposed semantic evaluation metrics and human assessments, while revealing differences between semantic-based and traditional lexical evaluation approaches.",
+      "published": "2026-12-31T10:42:10+00:00",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Khloud Al Jallad",
+        "Nada Ghneim",
+        "Ghaida Rebdawi"
+      ],
+      "url": "https://arxiv.org/abs/2612.50213",
+      "score": 63.0,
+      "reasons": [
+        "عربية: arabic",
+        "موضوع: معالجة اللغة الطبيعية, التوليد بالانتشار",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": true
+    },
+    {
+      "arxiv_id": "2612.51005",
+      "version": 1,
+      "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+      "abstract": "Digital pathology has the potential to transform clinical practice by enabling quantitative, reproducible characterization of tissue architecture from hematoxylin and eosin (H&E) stained whole-slide images (WSIs). However, progress in semantic segmentation -- a key step for many downstream analyses -- has been limited by the scarcity of large, densely annotated, and expertly curated datasets. This limitation is particularly acute in pancreatic ductal adenocarcinoma (PDAC), a highly lethal cancer type where accurate characterization of tumor architecture is critical for understanding disease progression and informing clinical workflows and decision-making. We introduce DeepSeg Human-Curated PDAC (DHCP), the first large-scale, multi-class, expert-curated segmentation dataset for PDAC histology. DHCP comprises 223 WSIs from 168 patients, drawn from the publicly available CPTAC-PDA cohort and a neoadjuvant-treated cohort, and is released as 75,519 non-overlapping 1024x1024 tiles with pixel-level labels for tumor, artery, vessel, nerve, and additional tissue classes, totaling 144,474 annotated structures. To enable exhaustive annotation at WSI scale, we developed a human-in-the-loop pipeline that combines automated segmentation with expert-guided refinement. Using DHCP, we benchmark a representative set of segmentation models, including U-Net, DeepLabV3+, SegFormer, and SwinUNet, as well as two foundation models: the medical foundation model MedSAM2, evaluated under both prompt-free and point-prompt settings, and the pathology-specific foundation model PathSegmentor. Upon publication, we will release the dataset, patient-level splits, baseline models, and evaluation code to support research in WSI segmentation and advance computational pathology.",
+      "published": "2026-12-31T17:54:14+00:00",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "authors": [
+        "Xin Xing",
+        "William Gasper",
+        "Zhikai Chi",
+        "Megan B. Wachsmann",
+        "Matteo Ligorio",
+        "Dario Ghersi"
+      ],
+      "url": "https://arxiv.org/abs/2612.51005",
       "score": 30.0,
       "reasons": [
-        "موضوع: الرؤية الحاسوبية, الترجمة الآلية",
+        "موضوع: الرؤية الحاسوبية, النماذج اللغوية الكبيرة",
         "ادعاء جديد: we introduce, first",
         "حديثة (أقل من 48 ساعة)"
       ],
       "arabic_relevant": false
     },
     {
-      "arxiv_id": "2612.48807",
+      "arxiv_id": "2612.50644",
       "version": 1,
-      "title": "Listen Deep, Speak Fast: Folding Looped Language Models for Full-Duplex Spoken Dialogue",
-      "abstract": "Full-duplex spoken dialogue models enable natural, real-time interaction but still struggle with complex reasoning tasks. Looped language models offer a promising way to deepen latent reasoning through repeated computation over shared layers. However, applying them to real-time spoken dialogue introduces substantial latency. We observe that the latency cost of additional loops is asymmetric between listening and speaking. While incoming audio embeddings can be processed in parallel within each chunk, autoregressive decoding incurs the cost of every loop for each generated token. Yet simply reducing loop depth during speaking leads to a severe loss of reasoning accuracy. Motivated by this observation, we propose DuplexLoop, an asymmetric loop folding framework that preserves deep iterative reasoning during listening while accelerating autoregressive decoding. DuplexLoop introduces Fold-LoRA to compress multi-loop computation into fewer speaking passes while reusing deep audio key-value states, and fused replay to restore full-depth dialogue history across turns. Across 1.4B and 2.6B backbones, single-loop and two-loop folding accelerate per-token decoding by approximately $4\\times$ and $2\\times$, respectively, while maintaining turn-taking behavior close to that of native four-loop inference. Single-loop folding more than halves the chunk-arrival time to first audio and keeps in-domain reasoning accuracy within 4.4 percentage points of native four-loop inference, whereas two-loop folding narrows this gap to within 0.4 percentage points. Under tight latency budgets, single-loop folding even outperforms four-loop inference on Spoken GSM8K.",
-      "published": "2026-12-30T16:37:10+00:00",
+      "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
+      "abstract": "As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to compare models across commonsense reasoning, knowledge, mathematics, summarization, programming, and more recent reasoning tasks. However, the results presented by benchmarks are highly dependent on the benchmarks selected and on the way the evaluations are performed. In this review, we first study how LLM benchmarks evolved from standard NLP tasks to more challenging reasoning and real-world problems. We show that newer benchmarks have increased the difficulty of evaluation, but problems such as saturation, data contamination, and sensitivity to evaluation settings are still present. We then examine six major leader-boards and show that they use different benchmark sets, few-shot settings, answer extraction methods, and scoring metrics. Therefore, the standardization provided by leader-boards remains limited. We also discuss important properties that are not captured well by capability scores alone, including reliability, factuality, safety, fairness, multilingual performance, calibration, agentic behavior, and deployment outcomes. Based on these observations, we present a three-layer framework for LLM evaluation infrastructure. The first layer concerns the governance and maintenance of benchmarks, the second concerns evaluation protocols, and the third concerns how evaluation results influence model development, selection, and deployment. Finally, we present recommendations for future evaluation ecosystems, including multidimensional reporting, transparent evaluation settings, and evaluations that better match the intended deployment conditions.",
+      "published": "2026-12-31T15:01:39+00:00",
       "categories": [
         "cs.CL",
-        "cs.SD"
+        "cs.AI",
+        "cs.CY"
       ],
       "authors": [
-        "Shuxin Zhuang",
-        "Wenpeng Zhang",
-        "Changyi Ma",
-        "Runsheng Yu"
+        "Hadi Al Khansa",
+        "Chaymaa Abbas",
+        "Mariette Awad"
       ],
-      "url": "https://arxiv.org/abs/2612.48807",
+      "url": "https://arxiv.org/abs/2612.50644",
       "score": 30.0,
       "reasons": [
-        "موضوع: الكلام والصوت, الرؤية الحاسوبية",
-        "ادعاء جديد: we propose, outperforms",
-        "حديثة (أقل من 48 ساعة)"
-      ],
-      "arabic_relevant": false
-    },
-    {
-      "arxiv_id": "2612.48688",
-      "version": 1,
-      "title": "Hiding in Plain Sight: Test-Time Invisible Watermark Attack in Feed-Forward 3D Gaussian Splatting",
-      "abstract": "Feed-forward 3D Gaussian Splatting (3DGS) enables rapid novel view synthesis from sparse context views, making the models practical for deployment. This accessibility also creates a security risk: unauthorized content manipulations. Existing 3DGS watermark methods primarily address owner-side protection by embedding ownership watermarks during training or fine-tuning, yet leave the offensive attacker-side misuse largely unexplored, where an attacker may inject unauthorized watermark without modifying a publicly deployed feed-forward model. In this paper, we present TWGS-Attack, the first test-time invisible watermark against feed-forward 3DGS, in which stealthy perturbations on input context views are disguised as ordinary user inputs, leading frozen models to render the attacked novel views faithfully. Our pipeline develops basic and stealthy attacks, proposing adversarial watermark with stealth-preserving optimization to balance watermark decoding accuracy and rendering fidelity. Experiments on RealEstate10K and ACID consistently achieve over 90% bit accuracy across various attack settings while preserving visual quality. We further perform evaluations under image distortions and cross-view and cross-model generalizations to demonstrate the robustness of the attack, revealing a critical threat in feed-forward 3DGS systems.",
-      "published": "2026-12-30T15:47:23+00:00",
-      "categories": [
-        "cs.CV"
-      ],
-      "authors": [
-        "Yang Chen",
-        "Yi Yu",
-        "Jiaming He",
-        "Chenqi Kong",
-        "Yueqi Duan",
-        "Yap-Peng Tan"
-      ],
-      "url": "https://arxiv.org/abs/2612.48688",
-      "score": 30.0,
-      "reasons": [
-        "موضوع: الرؤية الحاسوبية, التوليد بالانتشار",
+        "موضوع: معالجة اللغة الطبيعية, الترجمة الآلية",
         "ادعاء جديد: we present, first",
         "حديثة (أقل من 48 ساعة)"
       ],
       "arabic_relevant": false
     },
     {
-      "arxiv_id": "2612.49085",
+      "arxiv_id": "2612.51139",
       "version": 1,
-      "title": "A Unified 3D Generation Model for the Agent Era",
-      "abstract": "In the agent era, 3D creation is increasingly shifting from single-pass synthesis toward closed-loop workflows that flexibly compose generation, inspection, and modification. Existing 3D generative systems, however, typically rely on specialized models trained for individual stages of a predefined workflow. We introduce TRELLIS.3, a unified 3D generative foundation model that decouples model training from workflow design. We formulate diverse 3D operations as conditional geometry generation within a designated spatial domain, guided by semantic references, 3D spatial cues, and clean geometric context. By varying the domain, resolution, and conditions, an agent can use the same model to generate coarse shapes, refine surface details, complete missing regions, edit local geometry, extend scenes, or synthesize individual parts from references. To realize this formulation, we develop a VAE-free, local-global 3D Diffusion Transformer that performs flow matching directly on an explicit surface-displacement field, supporting open and non-manifold topologies while preserving untouched regions without re-encoding drift. Despite being designed to support a wide range of 3D operations, TRELLIS.3 achieves state-of-the-art image-to-3D generation quality. Beyond standalone generation, agents can compose its capabilities at inference time, independently or in collaboration with human creators, to enable diverse workflows, including ultra-high-resolution asset generation, large-scale scene generation, reference-guided part decomposition, multi-turn editing, and generative 3D reconstruction. By unifying diverse geometric operations within a single model, TRELLIS.3 opens new possibilities for flexible, agent-driven 3D content creation.",
-      "published": "2026-12-30T18:43:11+00:00",
+      "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+      "abstract": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a training-free Chain-of-Disassembly (CoD) method to segment the atomized LEGO assemblies. Our method jointly leverages visual evidence from a 2D MLLM and structural priors from foundational 3D segmentation models, and takes out well-segmented parts iteratively based on multi-view consistency to reduce occlusion and simplify part relations. Also, we take CoD as a data engine to generate LEGO annotations (1.86M atoms and 67K semantic parts) and take them as supervision to train LEGO SAM Flash, a fast native end-to-end LEGO segmentor, with residual adapters and an atom-level segmentation head. Further, we build LEGO SAM Bench, the first LEGO segmentation benchmark for quantitative evaluation, providing 347K atoms and 6.4K parts for a wide variety of LEGO models, e.g., indoor rooms, animals, buildings, etc. Experiments show that LEGO SAM achieves leading performance, outperforming the strongest baseline by 31.18%, and also facilitates various assembly-aware downstream applications such as semantic-aware instruction generation, text-guided grounding, and object/part retrieval. Our code and dataset will be publicly available.",
+      "published": "2026-12-31T18:49:35+00:00",
       "categories": [
-        "cs.CV"
+        "cs.CV",
+        "cs.GR"
       ],
       "authors": [
-        "Jianfeng Xiang",
-        "Sicheng Xu",
-        "Ruicheng Wang",
-        "Zelong Lv",
-        "Yue Dong",
-        "Jiaolong Yang"
+        "Jiahao Ge",
+        "Hanyou Zheng",
+        "Runsong Zhu",
+        "Hao Xu",
+        "Chi-Wing Fu"
       ],
-      "url": "https://arxiv.org/abs/2612.49085",
+      "url": "https://arxiv.org/abs/2612.51139",
       "score": 28.0,
       "reasons": [
         "موضوع: الرؤية الحاسوبية, النماذج اللغوية الكبيرة",
-        "ادعاء جديد: we introduce, state-of-the-art",
+        "ادعاء جديد: first, benchmark",
         "حديثة (أقل من 48 ساعة)"
       ],
       "arabic_relevant": false
     },
     {
-      "arxiv_id": "2612.49083",
+      "arxiv_id": "2612.50884",
       "version": 1,
-      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
-      "abstract": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a gap at deployment time from a small amount of environment interaction and use this gap to aid policy adaptation? We formulate this as a reward discovery setting and propose a framework, Meta-Rubrics, which infers a reward function, represented as a natural-language rubric, which can accurately assign credit to guide policy behavior at deployment time. In this framework, a rubric generator infers task-specific evaluation criteria, and an LLM judge applies these criteria to produce scalar scores and criterion-level feedback for candidate trajectories. The generator and judge are jointly optimized with RL over branched rollouts so that induced scores recover oracle reward orderings on held-out trajectories. At deployment time, this inferred reward can rank candidate responses or supply a signal for lightweight policy optimization with RL. We evaluate Meta-Rubrics on user simulation in Human-LM and curating data for a language model for an unseen task with a fixed fine-tuning budget. In both settings, Meta-Rubrics outperforms the highest non-oracle adaptation approaches such as in-context learning, evolutionary search, and rubric-based fine-tuning baselines.",
-      "published": "2026-12-30T18:41:28+00:00",
+      "title": "Towards Explainable and Generative AI for Fetal Ultrasound Image Analysis",
+      "abstract": "Artificial intelligence (AI) has transformed medical imaging and is becoming the standard for fetal ultrasound image preprocessing and analysis. However, responsible clinical deployment remains challenging due to concerns about transparency, bias, and robustness. This thesis adopts a human-centered perspective on explainable AI as a practical toolkit that can help people understand the strengths and limitations of AI models and datasets, supporting the responsible deployment of robust and fair AI systems. Motivated by the power of counterfactual explanations that explore realistic ``what-if'' scenarios and bridge explainable and generative AI, we focus on developing novel methods for counterfactual generation that serve both model-centric and data-centric analysis to understand model decisions and reveal biases in the data. Building on this perspective, we leverage modern generative diffusion models to build practical tools for unsupervised fetal brain anomaly detection and counterfactual generation in fetal image quality assessment, enabling downstream applications such as diagnosis of rare fetal brain cases and personalised training for novice sonographers. In addition, we advance the state-of-the-art in predicting spontaneous preterm deliveries from transvaginal ultrasound while enhancing explainability through actionable, clinician-oriented AI feedback. We hope our contributions outline a practical path toward establishing explainable and generative AI in fetal ultrasound image analysis and prenatal care.",
+      "published": "2026-12-31T16:54:19+00:00",
       "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL",
-        "cs.MA"
+        "cs.CV"
       ],
       "authors": [
-        "Anikait Singh",
-        "Chelsea Finn",
-        "Aviral Kumar",
-        "Rémi Munos"
+        "Paraskevas Pegios"
       ],
-      "url": "https://arxiv.org/abs/2612.49083",
+      "url": "https://arxiv.org/abs/2612.50884",
+      "score": 28.0,
+      "reasons": [
+        "موضوع: الرؤية الحاسوبية, التوليد بالانتشار",
+        "ادعاء جديد: state-of-the-art, novel",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.50755",
+      "version": 1,
+      "title": "FIRMAS: An Evidence-Grounded Multi-Agent Review System for Quantamental Equity Allocation",
+      "abstract": "Large Language Model (LLM) agents can write investment reviews at scale, but claims in their reports lack reliable links to evidence. We introduce FIRMAS, a Financial Investment Review Multi-Agent System. Its 14 LLM agents, from investment analysts to an investment committee, write quantamental stock reviews that combine quantitative models with fundamental analysis. Each claim is linked to retrieved evidence. Two evidence guardrails check analyst notes and the reports synthesized from them. They flag documents with unsupported or contradicted claims. The unsupported share rises from 2.1\\% of notes to 10.6\\% of reports, suggesting amplification during synthesis. A deterministic rule turns each committee brief into portfolio weights, so every weight remains traceable to claims and evidence. In a 52-week 2025 backtest of 15 European large-cap stocks, FIRMAS improves momentum selection, and the portfolio outperforms momentum (MOM) after transaction costs. Cumulative returns are 58.03% net and 74.19% gross, versus 34.18% and 37.25% for MOM. Risk-adjusted returns also exceed those of all other benchmarks. Estimated LLM inference costs total EUR 21.91 across all layers, about EUR 0.03 per brief. FIRMAS is publicly available.",
+      "published": "2026-12-31T15:54:11+00:00",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Loris Bergeron",
+        "Jérôme François",
+        "Radu State",
+        "Jean Hilger"
+      ],
+      "url": "https://arxiv.org/abs/2612.50755",
       "score": 28.0,
       "reasons": [
         "موضوع: معالجة اللغة الطبيعية, النماذج اللغوية الكبيرة",
-        "ادعاء جديد: outperforms, first",
+        "ادعاء جديد: we introduce, outperforms",
         "حديثة (أقل من 48 ساعة)"
       ],
       "arabic_relevant": false
     },
     {
-      "arxiv_id": "2612.48994",
+      "arxiv_id": "2612.50583",
       "version": 1,
-      "title": "Omni Agents' Last Exam",
-      "abstract": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains, where both sound and vision are essential to delivering production-ready artifacts. All agents operate in a unified GPU environment with professional media software and 24 local specialist models. Host-side verifiers grade deliverables via integrity checks, project re-rendering, deterministic metrics, and multimodal judging. Across three rounds of 17 frontier model-harness configurations, top-ranked Claude Opus 5.6 averages only 62.34/100; 70.5% of zero scores stem from missing deliverables or failed verification gates, while perception and understanding remain the leading error source.",
-      "published": "2026-12-30T17:58:45+00:00",
+      "title": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+      "abstract": "Vision-Language-Action (VLA) models for wheeled, legged and aerial robots generally assume a base that carries the camera and follows a velocity command. Snake robots, which can enter narrow spaces in collapsed buildings, have no such base, and their joints swing the camera during locomotion. In this paper, we present SnakeVLA, the first VLA model for snake robots. A vision-language model trained from the low viewpoint of the snake robot finds the target of a natural language instruction in the image of the head camera. The target is expressed with respect to the axis of the whole body, which compensates for the swing of the camera, and a single whole-body policy moves all joints toward it. We also present RubbleRoom, a dataset of 7,198 intact and collapsed indoor scenes with people. In held-out houses of RubbleRoom, SnakeVLA reaches the target person in 64.8% of the trials, compared with 35.1% when the vision-language model is not fine-tuned and 2.9% for the best of four existing vision-language navigation models. SnakeVLA is trained entirely in simulation and is successfully transferred zero-shot to a real snake robot.",
+      "published": "2026-12-31T14:28:45+00:00",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "authors": [
+        "Yongdong Wang",
+        "Yuya Shimizu",
+        "Yusheng Wang",
+        "Jiaxu Wu",
+        "Tetsushi Kamegawa",
+        "Yuichiro Toda",
+        "Wei Wu",
+        "Shengbo Eben Li",
+        "Hajime Asama",
+        "Atsushi Yamashita",
+        "Takayuki Matsuno"
+      ],
+      "url": "https://arxiv.org/abs/2612.50583",
+      "score": 28.0,
+      "reasons": [
+        "موضوع: الرؤية الحاسوبية, معالجة اللغة الطبيعية",
+        "ادعاء جديد: we present, first",
+        "حديثة (أقل من 48 ساعة)"
+      ],
+      "arabic_relevant": false
+    },
+    {
+      "arxiv_id": "2612.50392",
+      "version": 1,
+      "title": "Forget Not the \"Not\": Tracing and Boosting Negation in Unified Multimodal Models",
+      "abstract": "Unified multimodal models (UMMs) generate images with a large language model, yet they still ignore negation: asked for \"a woman without sunglasses,\" they often draw the sunglasses. We analyze why UMMs fail on negation by tracing the negation cue (not, no, without) through their language backbone. To this end, we introduce a contribution score that traces an MLP neuron back to the value vector of each prompt token, and apply it to three UMMs, LANCE-3B, Show-o2-7B, and Ovis-U1-3B. Negation turns out to be stored in a small set of MLP neurons at the sentence embedding token: only 14 of about 400K neurons (0.004%) in LANCE-3B. Moreover, a single early-layer neuron reads the negation cue directly, ranking it first among all prompt tokens in 96-100% of negated prompts. Yet this negation signal fades in later layers, so we ask whether strengthening the negation cue helps deliver the negation to the generated image: amplifying the negation cue's value vector at a single layer, without any training, improves negation success in all three UMMs. Negation in UMMs is read, but not delivered strongly enough to the generator.",
+      "published": "2026-12-31T12:42:36+00:00",
       "categories": [
         "cs.CV"
       ],
       "authors": [
-        "Jiahao Wang",
-        "Yize Zhang",
-        "Yukai Huang",
-        "Tong Wu",
-        "Qize Yang",
-        "Jiafu Tang",
-        "Zhongmou Ji",
-        "Jiaming Wang",
-        "An Ping",
-        "Junxian Zhang",
-        "Yinlong Zhou",
-        "Siyi Xie",
-        "Bofan Hua",
-        "Yiyan Ji",
-        "Jiangtao Wu",
-        "Yuxuan Wang",
-        "Jin Xu",
-        "Dayiheng Liu",
-        "Jiaheng Liu"
+        "Jiyoon Kim",
+        "Junha Park",
+        "Jaehui Hwang",
+        "Songkuk Kim",
+        "Jong-Seok Lee"
       ],
-      "url": "https://arxiv.org/abs/2612.48994",
+      "url": "https://arxiv.org/abs/2612.50392",
       "score": 28.0,
       "reasons": [
-        "موضوع: الكلام والصوت, الرؤية الحاسوبية",
-        "ادعاء جديد: we introduce, benchmark",
+        "موضوع: الرؤية الحاسوبية, معالجة اللغة الطبيعية",
+        "ادعاء جديد: we introduce, first",
         "حديثة (أقل من 48 ساعة)"
       ],
       "arabic_relevant": false
     },
     {
-      "arxiv_id": "2612.48987",
+      "arxiv_id": "2612.50249",
       "version": 1,
-      "title": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier",
-      "abstract": "Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedback depends on what we can verify. Existing verifiable data pipelines couple an environment, task generator, and grader to one capability or benchmark, limiting reuse, while mining only historical records narrows the tasks derivable from real environments. Expanding verifiable capabilities is therefore central to agent training data. We present LOOM, a general-purpose data system for verifiable tasks that decouples execution environments, synthesis steps, and task definitions so agents can build environments, generate tasks, and verify them at scale. The environment pipeline turns each GitHub repository into a Super Docker image restoring multiple revisions; once validated offline, one image supports many tasks. All task types share one synthesis and verification process. Agents encode a target capability or benchmark in a versioned evaluation adapter specifying the deliverable, verification conditions, and quality requirements. Existing adapters scan new repositories for tasks, and adding a capability requires only a new adapter. We instantiate LOOM for repository-level software engineering with ten adapters, including bug repair, feature development, refactoring, dependency migration, and test engineering. Across 1,000 paired repositories, Super Docker raised 24-month continuous offline build coverage from 32.0% to 82.1% over latest-commit images. We delivered 1,284 verifiable tasks from 358 repositories across nine languages at an estimated DeepSeek V4.1 Flash API cost of USD 0.067 per repository recipe and USD 1.51 per task (USD 1.57 with solver trials), and designed LoomBench, a multilingual benchmark holding out repository families across all ten capabilities.",
-      "published": "2026-12-30T17:56:30+00:00",
+      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+      "abstract": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on a single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in the LLM era, classical operators can return as an accurate, transparent, and lightweight solution for medical image segmentation.",
+      "published": "2026-12-31T11:07:17+00:00",
       "categories": [
-        "cs.SE",
-        "cs.AI",
-        "cs.CL"
+        "cs.CV"
       ],
       "authors": [
-        "Weijun Zeng",
-        "Jiani Li"
+        "Qing Xu",
+        "Zhen Chen"
       ],
-      "url": "https://arxiv.org/abs/2612.48987",
-      "score": 28.0,
-      "reasons": [
-        "موضوع: الرؤية الحاسوبية, الترجمة الآلية",
-        "ادعاء جديد: we present, benchmark",
-        "حديثة (أقل من 48 ساعة)"
-      ],
-      "arabic_relevant": false
-    },
-    {
-      "arxiv_id": "2612.48856",
-      "version": 1,
-      "title": "FidOpt: A frictionless research exchange for biomedical imaging",
-      "abstract": "To compare a new method with the state of the art in biomedical image analysis, researchers gather datasets, write a unique preprocessing pipeline, pick splits, reimplement metrics and generate baselines. Every paper does this again, and a little differently: of the 111 papers on image registration and synthesis at MICCAI 2024 and 2025, we found only eight that use even one dataset with the same split as another paper on the same task. Results produce more doubt than trust. Progress built from previous results is severely impaired. While code and data are now commonly shared, reproducibility is elusive in practice. Recent developments in empirical machine learning owe their pace to the opposite, which Donoho calls a frictionless research exchange: shared data, code that re-executes, and challenges with a public leaderboard. We present FidOpt, an AI agent-enabled dynamic benchmark built to be that exchange for biomedical image analysis. FidOpt puts the three practices in one place: a corpus built once from public datasets, every method is an application at a pinned version that anyone can run again, and challenges that do not close, with one scorer and public leaderboards. It takes the whole evaluation off a researcher's hands, or an agent's, and keeps scoring the same for everyone. An exchange that a field optimizes against has to be trusted: AI systems learn a task as easily as it can be verified, the verifier's law, and a measure made a target is exploited wherever it is wrong, Goodhart's law. FidOpt therefore holds ten rules, under which trust rests on execution, not on secrecy, and the measure can be improved as well as the methods. At release it holds 355 public datasets with 6,786 test cases, and 74 methods and published variants. This paper sets out the vision and the rules. Website: https://fidopt.io",
-      "published": "2026-12-30T16:56:35+00:00",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "authors": [
-        "Valentin Boussot",
-        "Matthew McCormick"
-      ],
-      "url": "https://arxiv.org/abs/2612.48856",
+      "url": "https://arxiv.org/abs/2612.50249",
       "score": 28.0,
       "reasons": [
         "موضوع: الرؤية الحاسوبية, النماذج اللغوية الكبيرة",
-        "ادعاء جديد: we present, benchmark",
+        "ادعاء جديد: we propose, we introduce",
         "حديثة (أقل من 48 ساعة)"
       ],
       "arabic_relevant": false
     },
     {
-      "arxiv_id": "2612.48813",
+      "arxiv_id": "2612.50131",
       "version": 1,
-      "title": "SLTC: A Provenance-Labelled Corpus of Sri Lankan Tamil and an Analysis of Variety Bias in Tamil Web Data",
-      "abstract": "Tamil is an official language in Sri Lanka, Singapore and Tamil Nadu, India, but most Tamil resources are built from Indian text, and large corpora give both Sri Lankan and Indian Tamil one language code. We call this the Indian-Tamil default. To measure it, we present SLTC, a corpus of Sri Lankan Tamil with 295.9M words from 119 sources. It covers regional, community and Sri Lankan Tamil diaspora news, and parliamentary, official, religious and heritage text, and records each document's source. We report three findings. First, Sri Lankan and diaspora sites supply 9-12% of Tamil words in three multilingual web corpora (FineWeb2, HPLT v2, GlotCC), close to Sri Lanka's speaker share, yet none labels this text. Second, quality filters, which discard text that a reference language model finds unusual, remove Sri Lankan news 3.0-5.6 times as often as Indian news when we re-implement them with 4-gram reference models. Third, in news writing the two varieties differ modestly overall. The difference is near-categorical for most words that name shared referents, such as police and hospital, and in four families of conventions: loan spelling, word-initial vowels, formal vocabulary and grammatical markers. A classifier separates the varieties on unseen outlets after names, institutions and these words are masked (macro-F1 0.97), although a topic effect is not ruled out. We release our corpus, SLTC, with a tokenizer, a spell checker and a word completer trained on it.",
-      "published": "2026-12-30T16:38:46+00:00",
+      "title": "Localizing Numerical Failure Modes in Large Language Model-Based Fault Diagnosis for Predictive Maintenance: A Step-Level Evaluation Across Models",
+      "abstract": "Large language models (LLMs) are increasingly proposed as diagnostic assistants in industrial automation, yet their ability to execute deterministic physical rules remains insufficiently evaluated at the reasoning-step level. This study addresses fine-grained fault diagnosis using the AI4I 2020 benchmark dataset, covering five machine failure modes with differing arithmetic complexity. We propose a five-stage waterfall verification framework: rule coverage, value extraction, computation, threshold comparison, and diagnostic compilation, to identify the earliest source of diagnostic errors in generative models. Two cost-effective models, GPT-4o-mini and Gemini 2.5 Flash, are evaluated under four progressively augmented prompt conditions; Llama 3.3 70B and GPT-5.6 Luna provide cross-model validation under the rules-only condition. Diagnostic errors are mainly confined to the computation stage and follow an arithmetic complexity gradient. Failure patterns are model-specific: GPT-4o-mini exhibits variable truncation, omitting computation operands in 54.45% of power-failure calculations, whereas Llama 3.3 70B exhibits formula-punting, returning unevaluated expressions in 68.9% of responses. Neither pattern is observed in Gemini 2.5 Flash or GPT-5.6 Luna. Adding SHAP feature attributions produces statistically significant but directionally inconsistent diagnostic changes in GPT-4o-mini, while no significant effect is found for Gemini 2.5 Flash. Self-reported confidence does not reliably track computational correctness. Schema sensitivity varies by fault type. Finally, an external calculator eliminates computation errors for GPT-4o-mini, though errors remain at threshold comparison. These findings show that model-specific process evaluation can improve generative AI reliability in industrial diagnostic workflows.",
+      "published": "2026-12-31T09:40:49+00:00",
       "categories": [
+        "cs.LG",
         "cs.CL"
       ],
       "authors": [
-        "Luxshan Thavarasa",
-        "Krishnakumar Lainitha",
-        "Sivasuthan Sukumar",
-        "Piratheepan Mathivathanan",
-        "Jubeerathan Thevakumar"
+        "A. F. M. Farhad",
+        "Sukanta Nath",
+        "Dipta Dhar",
+        "Md Sadman Hafiz"
       ],
-      "url": "https://arxiv.org/abs/2612.48813",
+      "url": "https://arxiv.org/abs/2612.50131",
       "score": 28.0,
       "reasons": [
-        "موضوع: التعرف على النصوص, معالجة اللغة الطبيعية",
-        "ادعاء جديد: we present, first",
-        "حديثة (أقل من 48 ساعة)"
-      ],
-      "arabic_relevant": false
-    },
-    {
-      "arxiv_id": "2612.48799",
-      "version": 1,
-      "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
-      "abstract": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data annotations that connect local events across a narrative and a memory mechanism that retrieves useful context from an expanding, imperfect generation history. To this end, we construct CineLong-709K, a long-video dataset comprising 708,794 videos totaling approximately 20k hours, with individual sequences lasting up to 148 seconds. Its global-to-local annotations link persistent identities to local events, dialogue, and cross-chunk dependencies. Building on this dataset, we propose CineLong, a framework for long-horizon audio-visual generation that combines long-term memory for recalling characters, voices, and scenes with short-term memory for continuing ongoing actions and speech. At inference, a Goal-Driven Memory Agent (GDMA) uses the target prompt to select relevant historical chunks and the most useful keyframe within each of their shots, retaining the associated audio as context. To improve robustness, Audio-Visual Error Recycling (AVER) introduces model-derived visual and acoustic errors into memory during training. On CineLong-Bench, CineLong outperforms existing baselines in subject and background recall, cross-chunk audio continuity, and script adherence, while maintaining competitive visual quality.",
-      "published": "2026-12-30T16:35:22+00:00",
-      "categories": [
-        "cs.CV"
-      ],
-      "authors": [
-        "Minghong Cai",
-        "Zhenhao Yang",
-        "Kaixin Ding",
-        "Xiao Fu",
-        "Peiwen Sun",
-        "Yilei Jiang",
-        "Yuang Ai",
-        "Jiadi You",
-        "Xuyuan Xiong",
-        "Kaiqi Liu",
-        "Chuang Yu",
-        "Xiangyu Yue"
-      ],
-      "url": "https://arxiv.org/abs/2612.48799",
-      "score": 28.0,
-      "reasons": [
-        "موضوع: الكلام والصوت, الرؤية الحاسوبية",
-        "ادعاء جديد: we propose, outperforms",
-        "حديثة (أقل من 48 ساعة)"
-      ],
-      "arabic_relevant": false
-    },
-    {
-      "arxiv_id": "2612.48467",
-      "version": 1,
-      "title": "SphereRoute-Nano: Deploying a 63.5 MiB CPU-Native Hypersphere Router for Edge Routing and Local Wiki Retrieval",
-      "abstract": "Edge agent workbenches and local-first knowledge tools must route user requests across dynamic workflow menus, guard out-of-distribution (OOD) inputs, and support hybrid document recall under tight CPU latency and memory budgets. Single-pass causal-LM routers (e.g., an 800M Q5_K_M model, 568.3 MiB) incur 2.3 s median CPU latency due to O(K) cross-encoding, while loading an unpruned 250k-token multilingual tokenizer alone consumes 278.3 MiB RSS. We present SphereRoute-Nano, a CPU-native bilingual (EN+ZH) hypersphere router built from a vocabulary-pruned multilingual-e5-small backbone (100,213 kept tokens), five core Q8_0 ProtoMoE residual heads plus an optional financial head (62.64 MiB Pure-Neural / 63.53 MiB full Q8_0; 54.48 MiB Q4 ONNX bundle with heads.onnx), and a cosine MenuFamiliarityGate (theta_fam=0.99). Across 24,245 items in 10 suites plus 600 OOD items, Pure-Neural Q8_0 Nano reaches 80.50% micro / 64.43% macro (81.89%/69.86% with +Sym+FPB) and 70.33% OOD accuracy versus 82.38-82.82% micro for 17x-larger same-data BF16 baselines. In controlled host-CPU telemetry, vocabulary pruning cuts tokenizer RSS by 73.8% (+251.5 to +65.9 MiB) and cold-start time by 3.47x, running the full Q4 router in 183.5 MiB RSS with near-constant latency over K=2..255 (27.04-27.09 ms P50) and 95.3 QPS across 8 client threads (12.23-39.03 ms single-stream P50). Reusing the same 29.95 MiB Q4 backbone in a SAG-inspired BM25+RRF (k=60) recipe improves nDCG@10 over BM25 on BEIR SciFact (0.6644 to 0.6820, p=0.125 n.s.), BEIR NFCorpus (0.3108 to 0.3286, p=0.0074), and C-MTEB MMarco-ZH (0.7586 to 0.8886 dense / 0.8457 RRF, p=0.0001) with bit-exact heads.onnx OOD passthrough (max diff 0.0) and 0.7630 AUROC on 600-query SciFact leave-gold-out abstention.",
-      "published": "2026-12-30T13:48:59+00:00",
-      "categories": [
-        "cs.CL",
-        "cs.LG"
-      ],
-      "authors": [
-        "Wei Zhang"
-      ],
-      "url": "https://arxiv.org/abs/2612.48467",
-      "score": 28.0,
-      "reasons": [
-        "موضوع: التعرف على النصوص, الترجمة الآلية",
-        "ادعاء جديد: we present, first",
-        "حديثة (أقل من 48 ساعة)"
-      ],
-      "arabic_relevant": false
-    },
-    {
-      "arxiv_id": "2612.48368",
-      "version": 1,
-      "title": "FlowMentor: A Generative Critic for RL and On-Policy Distillation in Text-to-Image Generation",
-      "abstract": "Online reinforcement learning (RL) has proven effective for improving text-to-image (T2I) generation. However, most methods rely on external rewards that evaluate only the final image, providing no direct assessment of intermediate denoising states. Moreover, optimizing a single sparse reward can compromise other aspects of generation quality. Prior methods mitigate this through additional reward models or regularization, increasing the computational cost. We introduce FlowMentor, a framework for T2I post-training that unifies RL and on-policy distillation (OPD) through a single latent generative critic, termed the Mentor. We adapt a pretrained flow-matching model into a dense discriminative evaluator for RL while preserving its generative capabilities to serve as a teacher for OPD. The Mentor is jointly optimized for image-text alignment and flow matching using a small set of high-quality image-text pairs and graded compositional negatives. During policy optimization, it provides dense alignment rewards and denoising targets directly in the policy's latent space. Ablations show that OPD alone approaches the Mentor's performance, while RL alone surpasses it in compositional alignment but degrades visual quality. Joint training accelerates learning and improves alignment while preserving visual quality. These gains scale to larger generators and increasingly complex compositions. FlowMentor with SD3.5-M outperforms prior RL and distillation methods across three benchmarks, while reducing policy training costs by over $10\\times$ compared with multi-reward and multi-teacher approaches. On GenEval-2, FlowMentor with FLUX.1-dev achieves a score of 64.5, setting a new state of the art among open-weight models.",
-      "published": "2026-12-30T12:36:27+00:00",
-      "categories": [
-        "cs.CV"
-      ],
-      "authors": [
-        "Zeeshan Khan",
-        "Xin Yu",
-        "Shizhe Chen",
-        "Cordelia Schmid"
-      ],
-      "url": "https://arxiv.org/abs/2612.48368",
-      "score": 28.0,
-      "reasons": [
-        "موضوع: الرؤية الحاسوبية, التوليد بالانتشار",
-        "ادعاء جديد: we introduce, outperforms",
+        "موضوع: معالجة اللغة الطبيعية, النماذج اللغوية الكبيرة",
+        "ادعاء جديد: we propose, benchmark",
         "حديثة (أقل من 48 ساعة)"
       ],
       "arabic_relevant": false
